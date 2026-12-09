@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visiting Western Washington: parking, venues and where to stay</title>
+<meta name="description" content="Where visiting fans park, which gym or field each sport uses, hotels and streams for Western Washington University in Bellingham, WA."><meta property="og:title" content="Visiting Western Washington: parking, venues and where to stay"><meta property="og:description" content="Where visiting fans park, which gym or field each sport uses, hotels and streams for Western Washington University in Bellingham, WA."><meta property="og:type" content="website"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317513B'/%3E%3Cpath d='M8 16h14M16 9l7 7-7 7' fill='none' stroke='%23F4B400' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* Plan: a highway guide sign. Pine-green board, white lettering, one sign-yellow for the thing to tap. Venue cards read like exit signs. */
+:root{--bg:#F2F4EF;--card:#FFFFFF;--ink:#14201A;--mute:#55635B;--line:#D3D9D0;--pine:#17513B;--on-pine:#F4F7F2;--sign:#F4B400;--on-sign:#1B1600;
+--disp:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1511;--card:#16211B;--ink:#E9EFEA;--mute:#9DAAA1;--line:#2A3A31;--pine:#1E6B4E;--on-pine:#F4F7F2;--sign:#FFC527;--on-sign:#1B1600;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D1511;--card:#16211B;--ink:#E9EFEA;--mute:#9DAAA1;--line:#2A3A31;--pine:#1E6B4E;--on-pine:#F4F7F2;--sign:#FFC527;--on-sign:#1B1600;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body)}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}a{color:inherit}:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance;line-height:1.05}
+h2{font-size:26px;font-weight:800;margin:40px 0 14px}p{margin:0 0 12px}
+.top{background:var(--pine);color:var(--on-pine)}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{font:800 20px var(--disp);text-decoration:none}.tag{font-size:13px;opacity:.8}
+.exit{display:inline-block;background:var(--sign);color:var(--on-sign);font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:3px;margin:0 0 14px}
+.hero,.sh{padding:34px 0 6px}.hero h1{font-size:clamp(38px,8.5vw,68px);font-weight:800;max-width:14ch}.sh h1{font-size:clamp(44px,11vw,84px);font-weight:800}
+.sub{color:var(--mute);font-size:18px;max-width:58ch;margin-top:14px}
+.board{background:var(--pine);color:var(--on-pine);border-radius:10px;padding:6px;border:3px solid var(--pine);outline:2px solid var(--on-pine);outline-offset:-7px}
+.row[hidden],.state[hidden],.venue[hidden]{display:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 22px;grid-template-areas:"n a" "c a" "k a";gap:0 12px;align-items:center;padding:13px 16px;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--on-pine) 22%,transparent)}
+.row:last-child{border-bottom:0}.row:hover{background:color-mix(in srgb,var(--on-pine) 9%,transparent)}
+.row .n{grid-area:n;font:800 23px/1.1 var(--disp)}.row .c{grid-area:c;font-size:14px;opacity:.85}.row .k{grid-area:k;font-size:12.5px;opacity:.7;margin-top:2px}.row .a{grid-area:a;color:var(--sign);font-size:20px}
+.why{max-width:62ch}.back{display:inline-block;margin-top:18px;font-weight:700;font-size:15px}.back::before{content:"\2190  "}
+.venues{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.venue{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--pine);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.venue h3{font-size:22px;font-weight:800}.sport{margin:0;font:700 12px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--pine)}
+:root[data-theme="dark"] .sport{color:var(--sign)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sport{color:var(--sign)}}
+dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:6px 10px;font-size:15.5px}dt{font-weight:700;color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.go{margin-top:auto;font-weight:700;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}@media (max-width:680px){.two{grid-template-columns:1fr}}
+.btns{display:flex;flex-wrap:wrap;gap:10px}.btn{display:inline-block;background:var(--sign);color:var(--on-sign);font-weight:700;padding:11px 16px;border-radius:5px;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:9px 14px}
+.notes{margin:0;padding-left:20px;display:grid;gap:8px;max-width:64ch}
+.src{margin-top:40px;padding:18px;border:1px dashed var(--line);border-radius:8px;font-size:15px;color:var(--mute)}.src h2{margin:0 0 8px;font-size:18px;color:var(--ink)}.src ul{margin:0;padding-left:20px}
+footer{max-width:920px;margin:48px auto 0;padding:20px 18px 40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.finder{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:22px;border-bottom:1px solid var(--line)}
+#q{width:100%;font:500 18px var(--body);padding:14px 16px;border-radius:10px;border:2px solid var(--pine);background:var(--card);color:var(--ink)}
+#q::placeholder{color:var(--mute)}
+.fcs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.fc{flex:none;font:700 14px var(--body);padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.fc.on{background:var(--pine);border-color:var(--pine);color:var(--on-pine)}
+.count{margin:8px 0 0;font-size:14px;color:var(--mute)}
+.sth{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:30px;font-weight:800;margin:30px 0 12px}
+.sth .cnt{font:500 14px var(--body);color:var(--mute)}
+.none{color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:14px 16px}
+.row{transition:background .15s}.row .n{overflow-wrap:break-word}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chip{font:700 13px var(--body);padding:5px 11px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.chip.st{background:var(--pine);border-color:var(--pine);color:var(--on-pine)}
+
+.fd{flex:none;font:700 14px var(--body);padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.fd.on{background:var(--sign);border-color:var(--sign);color:var(--on-sign)}
+.fcs+.fcs{padding-top:6px}
+.basic{margin:16px 0 0;padding:12px 14px;border-left:5px solid var(--sign);background:var(--card);border-radius:4px;font-size:15.5px;max-width:62ch}
+
+.prose{max-width:64ch}.prose h2{font-size:22px;margin:28px 0 8px}
+footer a{font-weight:700}
+
+.venue.spon{border-top-color:var(--sign)}.venue.spon p{margin:0}
+.sponote{margin:14px 0 0;font-size:14.5px;color:var(--mute)}
+.ad{margin:28px 0 0;padding:12px;border:1px dashed var(--line);border-radius:8px;min-height:90px}
+
+.trust{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14.5px;color:var(--mute)}
+.trust b{color:var(--ink)}.trust li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sign);margin-right:8px}
+.mine{margin-top:22px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.mine label{display:block;font:800 19px var(--disp);margin-bottom:8px}
+#team{width:100%;font:500 17px var(--body);padding:12px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+#trips h2{margin:20px 0 12px;font-size:22px}
+.linkb{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;font-weight:700}
+.headsup{margin:22px 0 0;padding:14px 16px;background:var(--pine);color:var(--on-pine);border-radius:8px;max-width:64ch}
+.pick{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;align-items:center;scrollbar-width:none}
+.pl{flex:none;font-size:14px;color:var(--mute)}
+.sp{flex:none;font:700 14px var(--body);padding:9px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.sp.on{background:var(--pine);border-color:var(--pine);color:var(--on-pine)}
+.acts{margin:auto 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.acts .go{margin:0;background:var(--sign);color:var(--on-sign);padding:10px 14px;border-radius:5px;text-decoration:none}
+.share{font:700 15px var(--body);padding:8px 12px;border-radius:5px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.copied{font-size:13.5px;color:var(--mute);flex-basis:100%}.copied:empty{display:none}
+.row:active,.btn:active,.share:active,.sp:active,.fc:active,.fd:active{transform:translateY(1px)}
+.venue,.view{scroll-margin-top:12px}
+@media print{.top,.finder,.mine,.pick,.acts,.btns,.back,footer,.sponote{display:none!important}body{background:#fff;color:#000}.venue{break-inside:avoid;border:1px solid #999}.headsup{background:none;color:#000;border:1px solid #000}}
+
+#tripsb .k{display:none}
+</style></head><body>
+<div class="top"><div class="wrap"><a class="brand" href="../">The Visiting Section</a><span class="tag">Away-game guides</span></div></div>
+<main class="wrap"><div class="spg" data-school="Western Washington"><a class="back" href="../">All schools</a>
+<header class="sh"><p class="exit">Visiting</p><h1>Western Washington</h1><p class="sub">Western Washington University Vikings</p><p class="chips"><span class="chip st">Washington</span><span class="chip">Bellingham, WA</span><span class="chip">GNAC</span><span class="chip">Division II</span></p></header>
+<p class="headsup"><b>Before you go.</b> The parking details come from a 2023 school article, which also said Lot 17G was closed. Check the campus parking map for changes.</p><h2>Venues and parking</h2><div class="pick" role="group" aria-label="Choose your sport"><span class="pl">I am going to</span><button class="sp on" type="button" data-s="">Any sport</button><button class="sp" type="button" data-s="Volleyball">Volleyball</button><button class="sp" type="button" data-s="Soccer">Soccer</button><button class="sp" type="button" data-s="Track and field">Track and field</button></div><div class="venues"><article class="venue" data-sports="Volleyball" data-venue="WECU Court at Carver Gym" data-where="On the Western Washington campus in Bellingham." data-park="Lot 19G near the Campus Rec Center. From West College Way take Wade King Service Road to the bottom of the hill and turn right. The school lists it as free from one hour before game time." data-sport="Volleyball. Check the schedule for other indoor sports."><p class="sport">Volleyball. Check the schedule for other indoor sports.</p><h3>WECU Court at Carver Gym</h3><dl><dt>Where</dt><dd>On the Western Washington campus in Bellingham.</dd><dt>Park</dt><dd>Lot 19G near the Campus Rec Center. From West College Way take Wade King Service Road to the bottom of the hill and turn right. The school lists it as free from one hour before game time.</dd></dl><p class="acts"><a class="go" href="https://www.google.com/maps/dir/?api=1&destination=WECU+Court+at+Carver+Gym+Western+Washington+University+Bellingham%2C+WA" target="_blank" rel="noopener">Directions</a><button class="share" type="button">Copy for the group chat</button><span class="copied" role="status"></span></p></article><article class="venue" data-sports="Soccer" data-venue="Harrington Field" data-where="At the south end of campus." data-park="Not listed by the school." data-sport="Soccer"><p class="sport">Soccer</p><h3>Harrington Field</h3><dl><dt>Where</dt><dd>At the south end of campus.</dd><dt>Park</dt><dd>Not listed by the school.</dd></dl><p class="acts"><a class="go" href="https://www.google.com/maps/dir/?api=1&destination=Harrington+Field+Western+Washington+University+Bellingham%2C+WA" target="_blank" rel="noopener">Directions</a><button class="share" type="button">Copy for the group chat</button><span class="copied" role="status"></span></p></article><article class="venue" data-sports="Track and field" data-venue="Civic Stadium" data-where="A city stadium in Bellingham, not on campus. Covered seating for 4,000." data-park="Not listed by the school." data-sport="Track meets"><p class="sport">Track meets</p><h3>Civic Stadium</h3><dl><dt>Where</dt><dd>A city stadium in Bellingham, not on campus. Covered seating for 4,000.</dd><dt>Park</dt><dd>Not listed by the school.</dd></dl><p class="acts"><a class="go" href="https://www.google.com/maps/dir/?api=1&destination=Civic+Stadium+Western+Washington+University+Bellingham%2C+WA" target="_blank" rel="noopener">Directions</a><button class="share" type="button">Copy for the group chat</button><span class="copied" role="status"></span></p></article></div>
+<div class="two"><section><h2>Staying over</h2><p>Book close to the venue you are actually going to. Some sports play off campus.</p>
+<p class="btns"><a class="btn hotel" data-city="Bellingham, WA" href="https://www.booking.com/searchresults.html?ss=Bellingham%2C+WA" target="_blank" rel="noopener">Hotels in Bellingham</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Western+Washington+University+Bellingham%2C+WA" target="_blank" rel="noopener">Food near campus</a></p></section>
+<section><h2>Can't make the trip?</h2><p>GNAC home games stream on the GNAC Network (pay per view). Check the school's schedule for the link.</p><p class="btns"><a class="btn alt" href="https://wwuvikings.com" target="_blank" rel="noopener">Vikings schedule</a></p></section></div>
+<h2>Good to know</h2><ul class="notes"><li>Lot 9G behind the SMATE building is for season ticket holders.</li></ul>
+<p class="sponote">Own a hotel or restaurant near Western Washington? <a href="../advertise/">Sponsor this page</a>.</p>
+<section class="src"><h2>Where this comes from</h2><p>Checked December 9, 2026 against the school's own pages. Schools change parking and prices without notice, so confirm before a long drive.</p><ul><li><a href="https://wwuvikings.com/facilities" target="_blank" rel="noopener">School facilities page</a></li><li><a href="https://wwuvikings.com/news/2023/9/20/general-wwu-volleyball-fan-parking-information.aspx" target="_blank" rel="noopener">Fan parking information</a></li><li><a href="https://wwuvikings.com/facilities/harrington-field/4" target="_blank" rel="noopener">Harrington Field</a></li></ul></section></div></main><footer><p><b>The Visiting Section</b> is an independent fan guide. It is not affiliated with or endorsed by any conference, the NCAA or any school.</p><p class="aff" hidden>Some hotel links earn us a commission at no cost to you.</p><p class="fix" hidden>Spot something out of date? Email <span class="em"></span>.</p><p><a href="../advertise/">Advertise</a> · <a href="../about/">About and how we earn</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms and disclaimer</a></p></footer><script>
+/* OWNER SETTINGS */
+const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:""}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
+if(CONFIG.HOTEL_AFFILIATE_ID){document.querySelectorAll("a.hotel").forEach(a=>a.href+="&aid="+encodeURIComponent(CONFIG.HOTEL_AFFILIATE_ID));document.querySelectorAll(".aff").forEach(x=>x.hidden=false)}
+if(CONFIG.CONTACT_EMAIL){document.querySelectorAll(".em").forEach(x=>x.textContent=CONFIG.CONTACT_EMAIL);document.querySelectorAll(".fix").forEach(x=>x.hidden=false);document.querySelectorAll(".nofix").forEach(x=>x.hidden=true)}
+
+function LS(k,v){try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){return null}}
+document.querySelectorAll(".spg").forEach(pg=>{const cards=[...pg.querySelectorAll(".venue")];
+pg.querySelectorAll(".sp").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.s;pg.querySelectorAll(".sp").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});cards.forEach(c=>{const t=c.dataset.sports;c.hidden=!!(k&&t&&!t.split("|").includes(k))})}));
+cards.forEach(c=>{const btn=c.querySelector(".share");if(!btn)return;btn.addEventListener("click",async()=>{const txt=vsShare(c);const out=c.querySelector(".copied");try{await navigator.clipboard.writeText(txt);out.textContent="Copied. Paste it in your chat."}catch(e){out.textContent="Could not copy on this device."}})})});
+function vsShare(c){const pg=c.closest(".spg");const sel=pg.querySelector(".sp.on");const sport=sel&&sel.dataset.s?sel.dataset.s:"";const d=c.dataset;const url=CONFIG.SITE_URL?"\n"+CONFIG.SITE_URL:"";return pg.dataset.school+(sport?" "+sport.toLowerCase():"")+": "+d.venue+".\nWhere: "+d.where+"\nPark: "+d.park+"\n(from The Visiting Section. Confirm with the school before you go.)"+url}
+window.vsShare=vsShare;
+const T=document.getElementById("team");if(T){const all=[...document.querySelectorAll("#groups .row")];
+function trips(){const slug=LS("vs-team")||"";T.value=slug;const me=all.find(r=>r.dataset.slug===slug);const box=document.getElementById("trips");if(!me){box.hidden=true;return}
+const b=document.getElementById("tripsb");b.textContent="";all.filter(r=>r.dataset.conf===me.dataset.conf&&r!==me).forEach(r=>{const c=r.cloneNode(true);c.hidden=false;b.appendChild(c)});
+document.getElementById("tripsh").textContent="Away trips for "+me.dataset.name+" families";box.hidden=false}
+T.addEventListener("change",()=>{LS("vs-team",T.value||null);trips()});document.getElementById("clearteam").addEventListener("click",()=>{LS("vs-team",null);trips();T.focus()});trips()}
+const Q=document.getElementById("q");if(Q){let conf="",div="";const rows=[...document.querySelectorAll("#groups .row")];
+function apply(){const t=Q.value.trim().toLowerCase();let n=0;rows.forEach(r=>{const ok=(!conf||r.dataset.conf===conf)&&(!div||r.dataset.div===div)&&(!t||r.dataset.q.includes(t));r.hidden=!ok;if(ok)n++});
+document.querySelectorAll("#groups .state").forEach(g=>{const any=[...g.querySelectorAll(".row")].some(r=>!r.hidden);const k=[...g.querySelectorAll(".row")].filter(r=>!r.hidden).length;g.querySelector(".cnt").textContent=k+(k===1?" school":" schools");g.hidden=!any});
+document.getElementById("count").textContent=n+(n===1?" school":" schools");document.getElementById("empty").hidden=n>0}
+Q.addEventListener("input",apply);document.querySelectorAll(".fd").forEach(b=>b.addEventListener("click",()=>{div=b.dataset.d;document.querySelectorAll(".fd").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});apply()}));document.querySelectorAll(".fc").forEach(b=>b.addEventListener("click",()=>{conf=b.dataset.c;document.querySelectorAll(".fc").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});apply()}));apply()}
+</script></body></html>
