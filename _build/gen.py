@@ -386,13 +386,13 @@ PRIV='''<a class="back" href="HOME">All schools</a><header class="sh"><p class="
 ADSPRIV<h2>Changes</h2><p>If the site ever adds analytics, email sign-ups or anything else that collects information, this page will be updated first.</p></div>'''
 JS='''<script>
 /* OWNER SETTINGS */
-const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:""}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
+const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:"https://williamalseth10.github.io/visiting-section/"}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
 if(CONFIG.HOTEL_AFFILIATE_ID){document.querySelectorAll("a.hotel").forEach(a=>a.href+="&aid="+encodeURIComponent(CONFIG.HOTEL_AFFILIATE_ID));document.querySelectorAll(".aff").forEach(x=>x.hidden=false)}
 if(CONFIG.CONTACT_EMAIL){document.querySelectorAll(".em").forEach(x=>x.textContent=CONFIG.CONTACT_EMAIL);document.querySelectorAll(".fix").forEach(x=>x.hidden=false);document.querySelectorAll(".nofix").forEach(x=>x.hidden=true)}
 
 function LS(k,v){try{if(v===undefined)return localStorage.getItem(k);v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){return null}}
 document.querySelectorAll(".spg").forEach(pg=>{const cards=[...pg.querySelectorAll(".venue")];
-pg.querySelectorAll(".sp").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.s;pg.querySelectorAll(".sp").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});cards.forEach(c=>{const t=c.dataset.sports;c.hidden=!!(k&&t&&!t.split("|").includes(k))})}));
+pg.querySelectorAll(".sp").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.s;pg.querySelectorAll(".sp").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});const has=(c,k)=>(c.dataset.sports||"").split("|").includes(k);const any=!!k&&cards.some(c=>has(c,k));cards.forEach(c=>{c.hidden=!!k&&(any?!has(c,k):!!c.dataset.sports)})}));
 cards.forEach(c=>{const btn=c.querySelector(".share");if(!btn)return;btn.addEventListener("click",async()=>{const txt=vsShare(c);const out=c.querySelector(".copied");try{await navigator.clipboard.writeText(txt);out.textContent="Copied. Paste it in your chat."}catch(e){out.textContent="Could not copy on this device."}})})});
 function vsShare(c){const pg=c.closest(".spg");const sel=pg.querySelector(".sp.on");const sport=sel&&sel.dataset.s?sel.dataset.s:"";const d=c.dataset;const url=CONFIG.SITE_URL?"\\n"+CONFIG.SITE_URL:"";return pg.dataset.school+(sport?" "+sport.toLowerCase():"")+": "+d.venue+".\\nWhere: "+d.where+"\\nPark: "+d.park+"\\n(from The Visiting Section. Confirm with the school before you go.)"+url}
 window.vsShare=vsShare;

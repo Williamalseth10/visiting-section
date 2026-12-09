@@ -36,9 +36,13 @@ with sync_playwright() as p:
     pg.goto(A+'#pacific-lutheran'); pg.wait_for_timeout(200); V='#v-pacific-lutheran'
     pg.click(V+' .sp[data-s="Football"]'); fb=pg.evaluate('[...document.querySelectorAll("'+V+' .venue")].filter(v=>!v.hidden).map(v=>v.dataset.venue)')
     pg.click(V+' .sp[data-s="Basketball"]'); bb=pg.evaluate('[...document.querySelectorAll("'+V+' .venue")].filter(v=>!v.hidden).map(v=>v.dataset.venue)')
-    t("11 Sport picker shows only that sport's venue",fb==["Sparks Stadium"] and bb==["Olson Auditorium, Names Family Court"],str(fb)+str(bb))
+    pk={}
+    for slug,sport in (("saint-martins","Baseball"),("george-fox","Basketball")):
+        pg.goto(A+'#'+slug); pg.wait_for_timeout(200); pg.click(f'#v-{slug} .sp[data-s="{sport}"]')
+        pk[slug]=pg.evaluate('[...document.querySelectorAll("#v-'+slug+' .venue")].filter(v=>!v.hidden).map(v=>v.dataset.venue)')
+    t("11 Sport picker shows only that sport's venue",fb==["Sparks Stadium"] and bb==["Olson Auditorium, Names Family Court"] and pk=={"saint-martins":["Saints Baseball Field"],"george-fox":["Miller Gymnasium, Wheeler Sports Center"]},str(fb)+str(bb)+str(pk))
     txt=pg.evaluate('vsShare(document.querySelector("'+V+' .venue:not([hidden])"))')
-    t("12 Group-chat message has the school, sport, venue and parking","Pacific Lutheran basketball: Olson Auditorium" in txt and "Park: " in txt and "Where: " in txt,txt[:60])
+    t("12 Group-chat message has the school, sport, venue and parking","Pacific Lutheran basketball: Olson Auditorium" in txt and "Park: " in txt and "Where: " in txt and txt.endswith("\nhttps://williamalseth10.github.io/visiting-section/"),repr(txt[-60:]))
     dirs=pg.evaluate('[...document.querySelectorAll(".venue a.go")].map(a=>a.href)')
     t("13 Every venue has a one-tap Directions link",len(dirs)>=160 and all(d.startswith("https://www.google.com/maps/dir/?api=1&destination=") and len(d)>60 for d in dirs),str(len(dirs)))
     pg.goto(A); pg.wait_for_timeout(200); pg.select_option('#team','george-fox'); pg.wait_for_timeout(100)
