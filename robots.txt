@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://williamalseth10.github.io/visiting-section/sitemap.xml

@@ -3,6 +3,8 @@ import html, os, urllib.parse, shutil, json
 # Paid local sponsors. Key = school slug. Each entry: name, kind ("Hotel", "Restaurant"...), line (one plain sentence), url (https).
 # Example: SPONSORS={"george-fox":[dict(name="Example Inn",kind="Hotel",line="Five minutes from campus, with a visiting-family rate.",url="https://example.com")]}
 SPONSORS={}
+# Public address of the site. Used in the sitemap, robots.txt, and the copied group-chat messages.
+SITE_URL="https://williamalseth10.github.io/visiting-section/"
 # Ad network. Leave off until a network has approved the site AND the owner says yes.
 ADS_ON=False
 AD_SNIPPET=""   # the network's own embed code, pasted exactly as they give it
@@ -386,7 +388,7 @@ PRIV='''<a class="back" href="HOME">All schools</a><header class="sh"><p class="
 ADSPRIV<h2>Changes</h2><p>If the site ever adds analytics, email sign-ups or anything else that collects information, this page will be updated first.</p></div>'''
 JS='''<script>
 /* OWNER SETTINGS */
-const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:"https://williamalseth10.github.io/visiting-section/"}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
+const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:"__SITE_URL__"}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
 if(CONFIG.HOTEL_AFFILIATE_ID){document.querySelectorAll("a.hotel").forEach(a=>a.href+="&aid="+encodeURIComponent(CONFIG.HOTEL_AFFILIATE_ID));document.querySelectorAll(".aff").forEach(x=>x.hidden=false)}
 if(CONFIG.CONTACT_EMAIL){document.querySelectorAll(".em").forEach(x=>x.textContent=CONFIG.CONTACT_EMAIL);document.querySelectorAll(".fix").forEach(x=>x.hidden=false);document.querySelectorAll(".nofix").forEach(x=>x.hidden=true)}
 
@@ -407,6 +409,7 @@ document.querySelectorAll("#groups .state").forEach(g=>{const any=[...g.querySel
 document.getElementById("count").textContent=n+(n===1?" school":" schools");document.getElementById("empty").hidden=n>0}
 Q.addEventListener("input",apply);document.querySelectorAll(".fd").forEach(b=>b.addEventListener("click",()=>{div=b.dataset.d;document.querySelectorAll(".fd").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});apply()}));document.querySelectorAll(".fc").forEach(b=>b.addEventListener("click",()=>{conf=b.dataset.c;document.querySelectorAll(".fc").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});apply()}));apply()}
 </script>'''
+JS=JS.replace("__SITE_URL__",SITE_URL)
 ICON="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317513B'/%3E%3Cpath d='M8 16h14M16 9l7 7-7 7' fill='none' stroke='%23F4B400' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
 def page(title,desc,body,brandhref,extra="",search="",about="about/",priv="privacy/"):
     return f'''<!DOCTYPE html>
@@ -426,7 +429,10 @@ for s in S:
     open(f'{out}/{s["slug"]}/index.html','w').write(page(f'Visiting {s["name"]}: parking, venues and where to stay',f'Where visiting fans park, which gym or field each sport uses, hotels and streams for {s["full"]} in {s["city"]}.',school(s,"../"),"../",about="../about/",priv="../privacy/"))
 for nm,body,t,d in(("advertise",ADV,"Advertise on The Visiting Section","Sponsor a school page and reach families travelling to small-college games."),("terms",TERMS,"Terms and disclaimer for The Visiting Section","The terms for using The Visiting Section and the limits of its information."),("about",ABOUT,"About The Visiting Section","How The Visiting Section works, where its facts come from and how it earns."),("privacy",PRIVT,"Privacy at The Visiting Section","What The Visiting Section collects, which is nothing.")):
     os.makedirs(f'{out}/{nm}',exist_ok=True); open(f'{out}/{nm}/index.html','w').write(page(t,d,body.replace("HOME","../"),"../",about="../about/",priv="../privacy/"))
-open(f'{out}/robots.txt','w').write("User-agent: *\nAllow: /\n")
+base=SITE_URL if SITE_URL.endswith("/") else SITE_URL+"/"
+sitemap_paths=[""]+["about/","privacy/","terms/","advertise/"]+[x["slug"]+"/" for x in S]
+open(f'{out}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{html.escape(base+x)}</loc></url>\n" for x in sitemap_paths)+"</urlset>\n")
+open(f'{out}/robots.txt','w').write("User-agent: *\nAllow: /\n"+("Sitemap: "+base+"sitemap.xml\n" if SITE_URL else ""))
 json.dump([{k:s[k] for k in("slug","name","full","city","st","conf","div","basic","site","src")} for s in S],open(f'{out}/schools.json','w'),indent=1)
 # single-file artifact with hash views
 views=f'<section class="view" id="v-home">{home(lambda s:"#"+s["slug"])}</section>'+"".join(f'<section class="view" id="v-{s["slug"]}" hidden>{school(s,"#home")}</section>' for s in S)+f'<section class="view" id="v-about" hidden>{ABOUT.replace("HOME","#home")}</section><section class="view" id="v-advertise" hidden>{ADV.replace("HOME","#home")}</section><section class="view" id="v-terms" hidden>{TERMS.replace("HOME","#home")}</section><section class="view" id="v-privacy" hidden>{PRIVT.replace("HOME","#home")}</section>'
