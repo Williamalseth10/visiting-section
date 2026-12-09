@@ -1,0 +1,1052 @@
+[
+ {
+  "slug": "george-fox",
+  "name": "George Fox",
+  "full": "George Fox University",
+  "city": "Newberg, OR",
+  "st": "OR",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://athletics.georgefox.edu",
+  "src": [
+   [
+    "Wheeler Sports Center",
+    "https://www.georgefox.edu/maps_locations/wheeler.html"
+   ],
+   [
+    "Bruins facilities",
+    "https://athletics.georgefox.edu/facilities"
+   ],
+   [
+    "Football game day",
+    "https://athletics.georgefox.edu/sports/2021/5/28/football-game-day-information.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "lewis-and-clark",
+  "name": "Lewis & Clark",
+  "full": "Lewis & Clark College",
+  "city": "Portland, OR",
+  "st": "OR",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://lcpioneers.com",
+  "src": [
+   [
+    "Directions and parking",
+    "https://lcpioneers.com/sports/2022/5/18/about-directions-directions.aspx"
+   ],
+   [
+    "Game day information",
+    "https://lcpioneers.com/sports/2022/5/18/information-Game-Day-Game-Day.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "linfield",
+  "name": "Linfield",
+  "full": "Linfield University",
+  "city": "McMinnville, OR",
+  "st": "OR",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://golinfieldwildcats.com",
+  "src": [
+   [
+    "Linfield visitors guide",
+    "https://golinfieldwildcats.com/sports/2017/7/6/visitors"
+   ],
+   [
+    "Parking by venue",
+    "https://golinfieldwildcats.com/sports/2017/8/23/parking.aspx?id=31"
+   ]
+  ]
+ },
+ {
+  "slug": "pacific",
+  "name": "Pacific",
+  "full": "Pacific University",
+  "city": "Forest Grove, OR",
+  "st": "OR",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://goboxers.com",
+  "src": [
+   [
+    "Athletic facilities",
+    "https://www.pacificu.edu/sports-recreation/athletic-facilities"
+   ],
+   [
+    "Directions and maps",
+    "https://pacificu.edu/node/7730"
+   ],
+   [
+    "Football parking closures",
+    "https://www.pacificu.edu/announcements/home-football-game-parking-lot-closures"
+   ]
+  ]
+ },
+ {
+  "slug": "pacific-lutheran",
+  "name": "Pacific Lutheran",
+  "full": "Pacific Lutheran University",
+  "city": "Tacoma, WA",
+  "st": "WA",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://golutes.com",
+  "src": [
+   [
+    "Directions and venues",
+    "https://golutes.com/sports/2018/5/15/directions.aspx"
+   ],
+   [
+    "Visiting team guide",
+    "https://golutes.com/sports/2018/5/15/visiting-team-guide.aspx"
+   ],
+   [
+    "Visitor parking",
+    "https://www.plu.edu/campus-safety/parking"
+   ]
+  ]
+ },
+ {
+  "slug": "puget-sound",
+  "name": "Puget Sound",
+  "full": "University of Puget Sound",
+  "city": "Tacoma, WA",
+  "st": "WA",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://loggerathletics.com",
+  "src": [
+   [
+    "Visitor information guide",
+    "https://loggerathletics.com/sports/2021/5/25/information-visitors.aspx?id=187"
+   ]
+  ]
+ },
+ {
+  "slug": "whitman",
+  "name": "Whitman",
+  "full": "Whitman College",
+  "city": "Walla Walla, WA",
+  "st": "WA",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://whitmanblues.com",
+  "src": [
+   [
+    "Sherwood Athletic Center",
+    "https://whitmanblues.com/facilities/sherwood-athletic-center/2"
+   ],
+   [
+    "Borleske Stadium",
+    "https://whitmanblues.com/facilities/?id=1"
+   ]
+  ]
+ },
+ {
+  "slug": "whitworth",
+  "name": "Whitworth",
+  "full": "Whitworth University",
+  "city": "Spokane, WA",
+  "st": "WA",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://whitworthpirates.com",
+  "src": [
+   [
+    "Athletic facilities",
+    "https://whitworthpirates.com/sports/2021/5/19/information-insideathletics-facilities.aspx"
+   ],
+   [
+    "Visitor parking",
+    "https://www.whitworth.edu/parking/"
+   ],
+   [
+    "Map and directions",
+    "https://www.whitworth.edu/campus-map"
+   ]
+  ]
+ },
+ {
+  "slug": "willamette",
+  "name": "Willamette",
+  "full": "Willamette University",
+  "city": "Salem, OR",
+  "st": "OR",
+  "conf": "NWC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://wubearcats.com",
+  "src": [
+   [
+    "McCulloch Stadium parking",
+    "https://www.wubearcats.com/facilities/mcculloch/parking"
+   ],
+   [
+    "Bearcats athletics",
+    "https://wubearcats.com"
+   ]
+  ]
+ },
+ {
+  "slug": "caltech",
+  "name": "Caltech",
+  "full": "California Institute of Technology",
+  "city": "Pasadena, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://gocaltech.com",
+  "src": [
+   [
+    "Directions",
+    "https://gocaltech.com/sports/2022/8/23/information-Directions-Directions.aspx"
+   ],
+   [
+    "Campus map",
+    "https://www.caltech.edu/map/campus"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-lutheran",
+  "name": "Cal Lutheran",
+  "full": "California Lutheran University",
+  "city": "Thousand Oaks, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://clusports.com",
+  "src": [
+   [
+    "Gilbert Arena",
+    "https://clusports.com/facilities/gilbert-arena/2"
+   ],
+   [
+    "Athletics facilities",
+    "https://clusports.com/sports/2023/7/24/facilities.aspx"
+   ],
+   [
+    "Visitor parking",
+    "https://ksc.callutheran.edu/community-members/"
+   ]
+  ]
+ },
+ {
+  "slug": "chapman",
+  "name": "Chapman",
+  "full": "Chapman University",
+  "city": "Orange, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://athletics.chapman.edu",
+  "src": [
+   [
+    "Hutton Sports Center",
+    "https://athletics.chapman.edu/sports/2023/6/15/facilities-hutton.aspx"
+   ],
+   [
+    "Quick facts and venues",
+    "https://athletics.chapman.edu/sports/2023/6/15/information-quickfacts.aspx"
+   ],
+   [
+    "Visitor parking map",
+    "https://www.chapman.edu/campus-services/parking-services/_files/visitor-parking-map-07-30-25.pdf"
+   ]
+  ]
+ },
+ {
+  "slug": "claremont-mudd-scripps",
+  "name": "Claremont-Mudd-Scripps",
+  "full": "Claremont-Mudd-Scripps Colleges",
+  "city": "Claremont, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://cmsathletics.org",
+  "src": [
+   [
+    "Directions",
+    "https://cms.prestosports.com/directions/index"
+   ],
+   [
+    "Sports Bowl fact sheet",
+    "https://www.cmc.edu/sports-bowl/fact-sheet"
+   ],
+   [
+    "Visitor information",
+    "https://cmsathletics.org/sports/2024/5/24/visitor-information.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "la-verne",
+  "name": "La Verne",
+  "full": "University of La Verne",
+  "city": "La Verne, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://leopardathletics.com",
+  "src": [
+   [
+    "Visitors guide: facilities",
+    "https://laverne.prestosports.com/insideAthletics/VisitorsGuide/facilities"
+   ],
+   [
+    "Visitors guide",
+    "https://laverne.prestosports.com/insideAthletics/VisitorsGuide/Index"
+   ],
+   [
+    "Parking rules",
+    "https://library.laverne.edu/about-us/library-a-z/driving-directions"
+   ]
+  ]
+ },
+ {
+  "slug": "occidental",
+  "name": "Occidental",
+  "full": "Occidental College",
+  "city": "Los Angeles, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://oxyathletics.com",
+  "src": [
+   [
+    "Quick facts and venues",
+    "https://oxyathletics.com/sports/2023/7/31/sportsinformation-quickfacts.aspx"
+   ],
+   [
+    "Facility information",
+    "https://oxyathletics.com/sports/2023/7/31/facilities-facility-hours.aspx"
+   ],
+   [
+    "Guest parking",
+    "https://www.oxy.edu/conference-services/guest-resources"
+   ]
+  ]
+ },
+ {
+  "slug": "pomona-pitzer",
+  "name": "Pomona-Pitzer",
+  "full": "Pomona and Pitzer Colleges",
+  "city": "Claremont, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://sagehens.com",
+  "src": [
+   [
+    "Directions",
+    "https://sagehens.com/sports/2023/7/27/information-directions.aspx"
+   ],
+   [
+    "Facilities and gameday guide",
+    "https://sagehens.com/facilities"
+   ]
+  ]
+ },
+ {
+  "slug": "redlands",
+  "name": "Redlands",
+  "full": "University of Redlands",
+  "city": "Redlands, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://goredlands.com",
+  "src": [
+   [
+    "Visitors guide",
+    "https://redlands.prestosports.com/Fan_Central/visitors_guide/overview"
+   ],
+   [
+    "Facilities",
+    "https://goredlands.com/facilities/"
+   ],
+   [
+    "Campus parking map",
+    "https://prod.w12.redlands.edu/contentassets/7de0b07b8d484181898b4982a158ccaa/uofr_campus_parking_map_2024.pdf"
+   ]
+  ]
+ },
+ {
+  "slug": "whittier",
+  "name": "Whittier",
+  "full": "Whittier College",
+  "city": "Whittier, CA",
+  "st": "CA",
+  "conf": "SCIAC",
+  "div": "D3",
+  "basic": false,
+  "site": "https://wcpoets.com",
+  "src": [
+   [
+    "Directions and parking",
+    "https://wcpoets.com/sports/2023/7/20/directions.aspx"
+   ],
+   [
+    "Athletic facilities",
+    "https://wcpoets.com/sports/2023/7/20/whittier-college-athletic-facilities.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "uc-santa-cruz",
+  "name": "UC Santa Cruz",
+  "full": "University of California, Santa Cruz",
+  "city": "Santa Cruz, CA",
+  "st": "CA",
+  "conf": "C2C",
+  "div": "D3",
+  "basic": false,
+  "site": "https://goslugs.com",
+  "src": [
+   [
+    "Driving directions",
+    "https://goslugs.com/sports/2021/4/30/visitors-driving-directions"
+   ],
+   [
+    "Athletic facilities",
+    "https://goslugs.com/sports/2021/4/30/x-s9e5i"
+   ],
+   [
+    "Visitor parking",
+    "https://recreation.ucsc.edu/about/contact.html"
+   ]
+  ]
+ },
+ {
+  "slug": "central-washington",
+  "name": "Central Washington",
+  "full": "Central Washington University",
+  "city": "Ellensburg, WA",
+  "st": "WA",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": false,
+  "site": "https://wildcatsports.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://wildcatsports.com/facilities"
+   ],
+   [
+    "Nicholson Arena",
+    "https://wildcatsports.com/facilities/nicholson-arena/3"
+   ],
+   [
+    "Directions and parking",
+    "https://wildcatsports.com/sports/2009/12/1/GEN_1201094430.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "saint-martins",
+  "name": "Saint Martin's",
+  "full": "Saint Martin's University",
+  "city": "Lacey, WA",
+  "st": "WA",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": true,
+  "site": "https://smusaints.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://smusaints.com/facilities"
+   ],
+   [
+    "Directions",
+    "https://smusaints.com/sports/2008/7/7/Directions?tab=directions"
+   ],
+   [
+    "Visitor guide (PDF)",
+    "https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf"
+   ]
+  ]
+ },
+ {
+  "slug": "seattle-pacific",
+  "name": "Seattle Pacific",
+  "full": "Seattle Pacific University",
+  "city": "Seattle, WA",
+  "st": "WA",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": false,
+  "site": "https://spufalcons.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://spufalcons.com/facilities"
+   ],
+   [
+    "Game day information",
+    "https://spufalcons.com/sports/2019/8/21/gameday-information"
+   ]
+  ]
+ },
+ {
+  "slug": "western-washington",
+  "name": "Western Washington",
+  "full": "Western Washington University",
+  "city": "Bellingham, WA",
+  "st": "WA",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": false,
+  "site": "https://wwuvikings.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://wwuvikings.com/facilities"
+   ],
+   [
+    "Fan parking information",
+    "https://wwuvikings.com/news/2023/9/20/general-wwu-volleyball-fan-parking-information.aspx"
+   ],
+   [
+    "Harrington Field",
+    "https://wwuvikings.com/facilities/harrington-field/4"
+   ]
+  ]
+ },
+ {
+  "slug": "western-oregon",
+  "name": "Western Oregon",
+  "full": "Western Oregon University",
+  "city": "Monmouth, OR",
+  "st": "OR",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": true,
+  "site": "https://wouwolves.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://wouwolves.com/facilities"
+   ],
+   [
+    "Directions",
+    "https://wouwolves.com/sports/2008/9/20/GEN_0920085417"
+   ]
+  ]
+ },
+ {
+  "slug": "northwest-nazarene",
+  "name": "Northwest Nazarene",
+  "full": "Northwest Nazarene University",
+  "city": "Nampa, ID",
+  "st": "ID",
+  "conf": "GNAC",
+  "div": "D2",
+  "basic": false,
+  "site": "https://nnusports.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://nnusports.com/facilities"
+   ],
+   [
+    "Visiting team guide",
+    "https://nnusports.com/sports/2026/10/22/visiting-team-guide.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-poly-humboldt",
+  "name": "Cal Poly Humboldt",
+  "full": "California State Polytechnic University, Humboldt",
+  "city": "Arcata, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://humboldtathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://humboldtathletics.com/facilities"
+   ],
+   [
+    "Lumberjack Arena",
+    "https://humboldtathletics.com/facilities/lumberjack-arena/1"
+   ],
+   [
+    "Campus map (PDF)",
+    "https://humboldtathletics.com/documents/2023/12/5/campusmap.pdf"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-poly-pomona",
+  "name": "Cal Poly Pomona",
+  "full": "California State Polytechnic University, Pomona",
+  "city": "Pomona, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://broncoathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://broncoathletics.com/facilities"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-dominguez-hills",
+  "name": "Cal State Dominguez Hills",
+  "full": "California State University, Dominguez Hills",
+  "city": "Carson, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://gotoros.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://gotoros.com/facilities"
+   ],
+   [
+    "Tickets and parking",
+    "https://gotoros.com/sports/2009/3/27/ABOUT_tickets.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-east-bay",
+  "name": "Cal State East Bay",
+  "full": "California State University, East Bay",
+  "city": "Hayward, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://www.eastbaypioneers.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://www.eastbaypioneers.com/facilities"
+   ],
+   [
+    "Pioneer Gymnasium",
+    "https://eastbaypioneers.com/facilities/pioneer-gymnasium/31"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-la",
+  "name": "Cal State LA",
+  "full": "California State University, Los Angeles",
+  "city": "Los Angeles, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://lagoldeneagles.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://lagoldeneagles.com/facilities"
+   ],
+   [
+    "University Gym",
+    "https://lagoldeneagles.com/facilities/university-gym/2"
+   ],
+   [
+    "Visitor parking",
+    "https://www.calstatela.edu/parking/visitor-parking"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-monterey-bay",
+  "name": "Cal State Monterey Bay",
+  "full": "California State University, Monterey Bay",
+  "city": "Seaside, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://otterathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://otterathletics.com/facilities"
+   ],
+   [
+    "Game day at CSUMB",
+    "https://otterathletics.com/sports/2021/11/7/game-day.aspx"
+   ],
+   [
+    "Maps and directions",
+    "https://csumb.edu/about/map-directions/"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-san-bernardino",
+  "name": "Cal State San Bernardino",
+  "full": "California State University, San Bernardino",
+  "city": "San Bernardino, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://csusbathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://csusbathletics.com/facilities"
+   ],
+   [
+    "Parking by venue",
+    "https://csusbathletics.com/sports/2022/12/7/parking.aspx"
+   ],
+   [
+    "Coussoulis Arena",
+    "https://csusbathletics.com/facilities/coussoulis-arena/1"
+   ]
+  ]
+ },
+ {
+  "slug": "cal-state-san-marcos",
+  "name": "Cal State San Marcos",
+  "full": "California State University San Marcos",
+  "city": "San Marcos, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://www.csusmcougars.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://www.csusmcougars.com/facilities"
+   ],
+   [
+    "The Sports Center",
+    "https://csusmcougars.com/facilities/the-sports-center/5"
+   ]
+  ]
+ },
+ {
+  "slug": "chico-state",
+  "name": "Chico State",
+  "full": "California State University, Chico",
+  "city": "Chico, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": false,
+  "site": "https://www.chicowildcats.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://www.chicowildcats.com/facilities"
+   ],
+   [
+    "Parking",
+    "https://chicowildcats.com/sports/2008/12/9/GEN_1209085855.aspx"
+   ],
+   [
+    "Art Acker Gymnasium",
+    "https://chicowildcats.com/facilities/art-acker-gymnasium/4"
+   ]
+  ]
+ },
+ {
+  "slug": "fresno-pacific",
+  "name": "Fresno Pacific",
+  "full": "Fresno Pacific University",
+  "city": "Fresno, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://www.fpusunbirds.com",
+  "src": [
+   [
+    "School athletics site",
+    "https://www.fpusunbirds.com"
+   ],
+   [
+    "School facilities page",
+    "https://www.fpusunbirds.com/facilities"
+   ]
+  ]
+ },
+ {
+  "slug": "menlo",
+  "name": "Menlo",
+  "full": "Menlo College",
+  "city": "Atherton, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://menloathletics.com",
+  "src": [
+   [
+    "School athletics site",
+    "https://menloathletics.com"
+   ],
+   [
+    "Athletic facilities",
+    "https://menloathletics.com/sports/2023/1/4/5233_133173257191790416.aspx"
+   ],
+   [
+    "Visiting team guide (PDF)",
+    "https://menloathletics.com/documents/2026/1/27/2025-26_Visiting_Team_Guide.pdf"
+   ],
+   [
+    "Maps and directions",
+    "https://www.menlo.edu/about/maps-directions/"
+   ]
+  ]
+ },
+ {
+  "slug": "san-francisco-state",
+  "name": "San Francisco State",
+  "full": "San Francisco State University",
+  "city": "San Francisco, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://www.sfstategators.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://www.sfstategators.com/facilities"
+   ],
+   [
+    "Cox Stadium",
+    "https://sfstategators.com/facilities/cox-stadium/2"
+   ],
+   [
+    "Parking and transportation",
+    "https://parking.sfsu.edu/"
+   ]
+  ]
+ },
+ {
+  "slug": "stanislaus-state",
+  "name": "Stanislaus State",
+  "full": "California State University, Stanislaus",
+  "city": "Turlock, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://www.warriorathletics.com",
+  "src": [
+   [
+    "School athletics site",
+    "https://www.warriorathletics.com"
+   ]
+  ]
+ },
+ {
+  "slug": "uc-merced",
+  "name": "UC Merced",
+  "full": "University of California, Merced",
+  "city": "Merced, CA",
+  "st": "CA",
+  "conf": "CCAA",
+  "div": "D2",
+  "basic": true,
+  "site": "https://ucmercedbobcats.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://ucmercedbobcats.com/facilities"
+   ],
+   [
+    "Hostetler Court",
+    "https://ucmercedbobcats.com/facilities/greg-and-cathie-hostetler-court/2"
+   ],
+   [
+    "Visitor parking",
+    "https://taps.ucmerced.edu/permits/visitorsvendors"
+   ]
+  ]
+ },
+ {
+  "slug": "biola",
+  "name": "Biola",
+  "full": "Biola University",
+  "city": "La Mirada, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": true,
+  "site": "https://thepacwest.com",
+  "src": [
+   [
+    "School athletics site",
+    "https://thepacwest.com"
+   ]
+  ]
+ },
+ {
+  "slug": "concordia-irvine",
+  "name": "Concordia Irvine",
+  "full": "Concordia University Irvine",
+  "city": "Irvine, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": false,
+  "site": "https://cuigoldeneagles.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://cuigoldeneagles.com/facilities"
+   ],
+   [
+    "Visitors guide",
+    "https://cuigoldeneagles.com/sports/2015/5/14/Visitors_Guide.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "dominican",
+  "name": "Dominican",
+  "full": "Dominican University of California",
+  "city": "San Rafael, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": true,
+  "site": "https://dominicanathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://dominicanathletics.com/facilities"
+   ],
+   [
+    "Directions",
+    "https://dominicanathletics.com/sports/2012/12/17/GEN_1217120017"
+   ],
+   [
+    "Visitor guide (PDF)",
+    "https://dominicanathletics.com/documents/2021/8/5/visitorsGuide-2324.pdf"
+   ]
+  ]
+ },
+ {
+  "slug": "jessup",
+  "name": "Jessup",
+  "full": "Jessup University",
+  "city": "Rocklin, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": false,
+  "site": "https://jessupathletics.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://jessupathletics.com/facilities"
+   ],
+   [
+    "Directions",
+    "https://jessupathletics.com/sports/2015/8/26/Directions.aspx"
+   ],
+   [
+    "Warrior Arena",
+    "https://jessupathletics.com/facilities/warrior-arena/7"
+   ]
+  ]
+ },
+ {
+  "slug": "point-loma",
+  "name": "Point Loma",
+  "full": "Point Loma Nazarene University",
+  "city": "San Diego, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": true,
+  "site": "https://thepacwest.com",
+  "src": [
+   [
+    "School athletics site",
+    "https://thepacwest.com"
+   ]
+  ]
+ },
+ {
+  "slug": "vanguard",
+  "name": "Vanguard",
+  "full": "Vanguard University",
+  "city": "Costa Mesa, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": false,
+  "site": "https://vanguardlions.com",
+  "src": [
+   [
+    "School facilities page",
+    "https://vanguardlions.com/facilities"
+   ],
+   [
+    "Parking information",
+    "https://vanguardlions.com/sports/2023/1/3/2946_133172544571745905.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "westmont",
+  "name": "Westmont",
+  "full": "Westmont College",
+  "city": "Santa Barbara, CA",
+  "st": "CA",
+  "conf": "PW",
+  "div": "D2",
+  "basic": true,
+  "site": "https://athletics.westmont.edu",
+  "src": [
+   [
+    "School athletics site",
+    "https://athletics.westmont.edu"
+   ],
+   [
+    "Athletic facilities",
+    "https://athletics.westmont.edu/sports/2024/7/19/westmont-athletic-facilities-test.aspx"
+   ],
+   [
+    "Directions",
+    "https://athletics.westmont.edu/sports/2016/11/22/directions.aspx"
+   ]
+  ]
+ }
+]
