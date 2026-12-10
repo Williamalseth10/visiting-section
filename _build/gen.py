@@ -388,7 +388,7 @@ PRIV='''<a class="back" href="HOME">All schools</a><header class="sh"><p class="
 ADSPRIV<h2>Changes</h2><p>If the site ever adds analytics, email sign-ups or anything else that collects information, this page will be updated first.</p></div>'''
 JS='''<script>
 /* OWNER SETTINGS */
-const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"",SITE_URL:"__SITE_URL__"}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
+const CONFIG={HOTEL_AFFILIATE_ID:"",CONTACT_EMAIL:"william@riseallstar.com",SITE_URL:"__SITE_URL__"}; // affiliate id once approved; contact email; SITE_URL = the public address, added to copied messages
 if(CONFIG.HOTEL_AFFILIATE_ID){document.querySelectorAll("a.hotel").forEach(a=>a.href+="&aid="+encodeURIComponent(CONFIG.HOTEL_AFFILIATE_ID));document.querySelectorAll(".aff").forEach(x=>x.hidden=false)}
 if(CONFIG.CONTACT_EMAIL){document.querySelectorAll(".em").forEach(x=>x.textContent=CONFIG.CONTACT_EMAIL);document.querySelectorAll(".fix").forEach(x=>x.hidden=false);document.querySelectorAll(".nofix").forEach(x=>x.hidden=true)}
 
