@@ -483,8 +483,16 @@
     "https://smusaints.com/sports/2008/7/7/Directions?tab=directions"
    ],
    [
-    "Visitor guide (PDF)",
+    "Visitor guide 2025-26 (PDF)",
     "https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf"
+   ],
+   [
+    "Soccer schedule",
+    "https://smusaints.com/sports/mens-soccer/schedule"
+   ],
+   [
+    "Facilities",
+    "https://smusaints.com/facilities"
    ]
   ]
  },
@@ -556,6 +564,10 @@
    [
     "Short-term parking permits",
     "https://wou.edu/safety/parking-services/wou-parking-permit-stations-policies/"
+   ],
+   [
+    "Admissions visit page (where to stay)",
+    "https://wou.edu/admission/visit/"
    ]
   ]
  },
@@ -626,6 +638,14 @@
    [
     "Wrestling schedule",
     "https://humboldtathletics.com/sports/mens-wrestling/schedule"
+   ],
+   [
+    "Cross country schedule",
+    "https://humboldtathletics.com/sports/mens-cross-country/schedule"
+   ],
+   [
+    "Rowing schedule",
+    "https://humboldtathletics.com/sports/womens-rowing/schedule"
    ],
    [
     "Campus map (PDF)",
@@ -862,8 +882,24 @@
     "https://menloathletics.com/sports/2023/1/4/5233_133173257191790416.aspx"
    ],
    [
-    "Visiting team guide (PDF)",
+    "Visiting team guide 2025-26 (PDF)",
     "https://menloathletics.com/documents/2026/1/27/2025-26_Visiting_Team_Guide.pdf"
+   ],
+   [
+    "Ticket box office",
+    "https://menloathletics.com/sports/2023/1/4/5312_133173257265174812.aspx"
+   ],
+   [
+    "Example game checkout (Dec 12, 2026)",
+    "https://events.hometownticketing.com/boxoffice/menlo/L2VtYmVkL2V2ZW50Lzc1MD9zaW5nbGU9MQ%3D%3D"
+   ],
+   [
+    "Campus parking",
+    "https://www.menlo.edu/life-at-menlo/transportation-parking/"
+   ],
+   [
+    "Tennis schedule",
+    "https://menloathletics.com/sports/mens-tennis/schedule"
    ],
    [
     "Maps and directions",
@@ -903,12 +939,16 @@
     "https://sfstategators.com/facilities/speedway-meadow-at-golden-gate-park/21"
    ],
    [
-    "Game parking and transit (ticket page)",
-    "https://tickets.sfstategators.com/event/sfsu-basketball-vs-stanislaus-state-xdewsq"
+    "Visitor parking and rates",
+    "https://www.sfsu.edu/departments/parking-and-transportation/visitors-and-maps"
    ],
    [
-    "Visitor parking",
-    "https://www.sfsu.edu/departments/parking-and-transportation/visitors-and-maps"
+    "Game parking and transit (Dec 10, 2026 ticket page)",
+    "https://tickets.sfstategators.com/event/san-francisco-state-mens-basketball-vs-pacific-u-fs2d47"
+   ],
+   [
+    "Hotels (admissions page)",
+    "https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitment/admissions-welcome-center/visit-san-francisco"
    ],
    [
     "Campus maps and directions",
@@ -938,6 +978,14 @@
    [
     "Facilities",
     "https://warriorathletics.com/sports/2015/5/20/GEN_0520152355.aspx"
+   ],
+   [
+    "Softball field",
+    "https://warriorathletics.com/sports/2015/5/21/GEN_0521152650.aspx"
+   ],
+   [
+    "Golf schedule",
+    "https://warriorathletics.com/sports/mens-golf/schedule"
    ],
    [
     "Visitor's guide",
@@ -985,12 +1033,24 @@
     "https://ucmercedbobcats.com/facilities/aquatics-center/7"
    ],
    [
-    "Visiting team guide (PDF)",
-    "https://ucmercedbobcats.com/documents/2024/1/19/Visiting_Team_Guide_2023-2024__1_.pdf"
+    "Event parking (ticket site)",
+    "https://tickets.ucmercedbobcats.com/section/mens-and-womens-basketball-pyxk"
    ],
    [
-    "Visitor parking",
+    "Visitor parking permits",
     "https://taps.ucmerced.edu/permits/visitorsvendors"
+   ],
+   [
+    "Accessible drop-offs",
+    "https://accessibility.ucmerced.edu/getting-around/athletics-recreation"
+   ],
+   [
+    "Campus animal policy",
+    "https://access.ucmerced.edu/animal-policy"
+   ],
+   [
+    "Visiting team guide 2023-24 (PDF)",
+    "https://ucmercedbobcats.com/documents/2024/1/19/Visiting_Team_Guide_2023-2024__1_.pdf"
    ]
   ]
  },
@@ -1008,6 +1068,14 @@
    [
     "School facilities page",
     "https://athletics.biola.edu/facilities"
+   ],
+   [
+    "Ticket information",
+    "https://athletics.biola.edu/tickets"
+   ],
+   [
+    "Example checkout (Dec 14, 2026 basketball)",
+    "https://biola.universitytickets.com/w/event.aspx?id=2152"
    ],
    [
     "Visiting team guide 2026-27 (PDF)",
@@ -1068,8 +1136,12 @@
     "https://dominicanathletics.com/sports/2012/12/17/GEN_1217120017"
    ],
    [
-    "Visitor guide (PDF)",
+    "Visitor guide 2023-24 (PDF)",
     "https://dominicanathletics.com/documents/2021/8/5/visitorsGuide-2324.pdf"
+   ],
+   [
+    "Campus parking map (Sept 2026, PDF)",
+    "https://www.dominican.edu/sites/default/files/2026-09/dominican-university-campus-map.pdf"
    ],
    [
     "Kennelly Field",
@@ -1140,6 +1212,14 @@
    [
     "Tennis courts",
     "https://plnusealions.com/facilities/plnu-tennis-courts/9"
+   ],
+   [
+    "Event bag policy",
+    "https://www.pointloma.edu/offices/public-safety/safety-security-policies-plnu-events"
+   ],
+   [
+    "Admissions visit page (Bartell Hotels)",
+    "https://www.pointloma.edu/undergraduate/visit"
    ]
   ]
  },
@@ -1194,6 +1274,10 @@
    [
     "Lodging",
     "https://athletics.westmont.edu/sports/2016/11/23/lodging.aspx"
+   ],
+   [
+    "Cross country schedule",
+    "https://athletics.westmont.edu/sports/mens-cross-country/schedule"
    ],
    [
     "Campus address",
