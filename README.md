@@ -45,14 +45,10 @@ Sponsors and ads never change the facts in a guide.
 
 Every fact comes from the school's own website or its conference's, and each page links its sources. If a fact cannot be found, the page says "Not listed". Never guess an address, a parking lot, a price or a hotel.
 
-## Pages that still need work (12)
+## Pages that still need work (8)
 
 These are marked "Partial listing". For each one, open the school's facilities, directions and parking pages, then in `gen.py` fill in what is missing: which sports use each venue, the address, and where visitors park. Add each page you used to that school's sources. When a school is complete, set `basic=False` for it.
 
-- Saint Martin's (Lacey, WA, GNAC): `saint-martins/` · start at https://smusaints.com/facilities
-- Western Oregon (Monmouth, OR, GNAC): `western-oregon/` · start at https://wouwolves.com/facilities
-- Cal Poly Humboldt (Arcata, CA, CCAA): `cal-poly-humboldt/` · start at https://humboldtathletics.com/facilities
-- Fresno Pacific (Fresno, CA, CCAA): `fresno-pacific/` · start at https://www.fpusunbirds.com
 - Menlo (Atherton, CA, CCAA): `menlo/` · start at https://menloathletics.com
 - San Francisco State (San Francisco, CA, CCAA): `san-francisco-state/` · start at https://www.sfstategators.com/facilities
 - Stanislaus State (Turlock, CA, CCAA): `stanislaus-state/` · start at https://www.warriorathletics.com
@@ -62,7 +58,7 @@ These are marked "Partial listing". For each one, open the school's facilities, 
 - Point Loma (San Diego, CA, PW): `point-loma/` · start at https://thepacwest.com
 - Westmont (Santa Barbara, CA, PW): `westmont/` · start at https://athletics.westmont.edu
 
-Stanislaus State, Biola and Point Loma have no venues yet. Biola and Point Loma also have no school site link: find each school's official athletics site and replace the conference link. Saint Martin's has a visitor guide PDF that should fill in most of its page.
+Stanislaus State, Biola and Point Loma have no venues yet. Biola and Point Loma also have no school site link: find each school's official athletics site and replace the conference link.
 
 ## After the site has a public address
 

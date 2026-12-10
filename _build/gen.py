@@ -205,7 +205,21 @@ U("central-washington",[V("Nicholson Arena","Basketball, volleyball","715 E Dean
  V("CWU Soccer Field","Soccer","The northeast corner of the athletics complex.","Campus lots V18 and N22, near E 18th Ave and N Alder St.")],
  ["The school's directions do not mention permits or fees, so read the lot signs when you arrive."],False,
  [("Nicholson Arena","https://wildcatsports.com/facilities/nicholson-arena/3"),("Directions and parking","https://wildcatsports.com/sports/2009/12/1/GEN_1201094430.aspx")])
-U("saint-martins",src=[("Directions","https://smusaints.com/sports/2008/7/7/Directions?tab=directions"),("Visitor guide (PDF)","https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf")],notes=["Saint Martin's publishes a visitor guide, linked below. Check it for parking before you go."])
+SMUW="On the Saint Martin's campus in Lacey. Campus address: 5000 Abbey Way SE, Lacey, WA 98503. For online maps and GPS the school gives 5300 Pacific Ave SE, Lacey, WA 98503."
+SMUT="The school's visitor guide calls this the Track and Field and Soccer Complex. "+SMUW
+SMUP="Lots S and R. The fan entrance is off Lot S."
+U("saint-martins",[V("Marcus Pavilion","Basketball, volleyball","Hal and Inge Marcus Pavilion (Building 9 on the school's campus map), 5300 Pacific Avenue SE, Lacey, WA 98503. Seats 4,500. The main entrance is at the south end, facing Pacific Ave. Visiting teams may also use the side entrance.","Lots N, O or Q around the pavilion. Accessible parking in Lots N and P, first come first served."),
+ V("Saints Baseball Field","Baseball",SMUW,"Lot R, directly off Pacific Ave. The school says parking near the field is at your own risk because of foul balls."),
+ V("Saints Softball Field","Softball",SMUW,"Lots K and N, directly off Baran Drive. Accessible parking in Lots N and K."),
+ V("Saints Soccer Field","Soccer",SMUT,SMUP),
+ V("Track and Field Complex","Track and field",SMUT,SMUP),
+ V("Saints Field","Not listed. The school's page for this venue shows photos only.","Not listed.",NLS)],
+ ["Where to park depends on the sport. The school's visitor guide gives the lots for each venue, shown below, and a campus map.",
+  "Buses, shuttles and other large vehicles park in Lot R near the baseball field, off Father Meinrad Gaul Drive.",
+  "From Interstate 5, the school's directions page uses exit 109 (Martin Way) from the north and exit 108 (Sleater-Kinney Road / College Street) from the south, then College Street and Abbey Way.",
+  "Hotels named in the school's visitor guide: DoubleTree by Hilton Olympia Downtown Capitol District (the GNAC preferred hotel), Holiday Inn Express, Hampton Inn & Suites, La Quinta Inn, Candlewood Suites, Ramada and Comfort Inn, all in Lacey or Olympia.",
+  "Restaurants named in the guide: Pints & Quarts, Mayan Mexican Restaurant, Meconi's Subs, Chipotle, Jimmy John's, MOD Pizza, Applebee's, O'Blarney's Pub & Restaurant and Brewery City Pizza, all in Lacey or Olympia."],False,
+ [("Directions","https://smusaints.com/sports/2008/7/7/Directions?tab=directions"),("Visitor guide (PDF)","https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf")])
 U("seattle-pacific",[V("Royal Brougham Pavilion","Basketball, volleyball","3414 Third Avenue West, Seattle, WA 98119, at the corner of Third Avenue West and Nickerson Street.","Campus parking is free and open to the public after 5 p.m. on weekdays and all day on weekends."),
  V("Interbay Stadium","Soccer","3027 17th Avenue West, Seattle, WA 98119, at West Dravus Street. Not on the main campus.","Limited free parking in the stadium lot."),
  V("Wallace Field",None,None,NLS)],
@@ -216,15 +230,30 @@ U("western-washington",[V("WECU Court at Carver Gym","Volleyball. Check the sche
  V("Civic Stadium","Track meets","A city stadium in Bellingham, not on campus. Covered seating for 4,000.",NLS)],
  ["The parking details come from a 2023 school article, which also said Lot 17G was closed. Check the campus parking map for changes.","Lot 9G behind the SMATE building is for season ticket holders."],False,
  [("Fan parking information","https://wwuvikings.com/news/2023/9/20/general-wwu-volleyball-fan-parking-information.aspx"),("Harrington Field","https://wwuvikings.com/facilities/harrington-field/4")])
-U("western-oregon",[V("McArthur Field",None,"On Stadium Drive in Monmouth.","The McArthur Field lot. From Monmouth Ave, turn left onto the one-way street at Church St, then left into the lot. More parking is behind the stadium."),
- V("Wolves Athletic Center","Check the schedule for which teams play here.",None,NLS),V("WOU Baseball Field"),V("WOU Softball Field"),V("WOU Soccer Field")],
- ["From Highway 99W, the school's route is Main Street, then Monmouth Ave into campus."],True,[("Directions","https://wouwolves.com/sports/2008/9/20/GEN_0920085417")])
+U("western-oregon",[V("McArthur Field","Football, track and field","On Stadium Drive in Monmouth. Seats 3,000 in the main stands.","The McArthur Field lot. From Monmouth Ave, turn left onto the one-way street at Church St, then left into the lot. More parking is behind the stadium."),
+ V("Wolves Athletic Center","Basketball, volleyball","On the western edge of campus, across the street from McArthur Field, at Stadium Drive and Church Street. Seats 2,473. The school called it the New Physical Education Building until September 2025.","The McArthur Field lot, across the street."),
+ V("WOU Baseball Field","Baseball","On the west end of campus. Bleachers seat 420 behind home plate.",NLS),
+ V("WOU Softball Field","Softball","In the northwest corner of campus. The grandstand seats 200.","Parking is just beyond the left-field fence."),
+ V("WOU Soccer Field","Soccer","In the northwest part of campus. Bleachers seat 400.","Parking is within yards of the north end of the field."),
+ V("Ash Creek Preserve","Cross country","The cross-country course. The school gives no street address.","Buses park in the stadium or student housing lots (Lots G and J). Drop-off and pick-up is near the start along Church St. Spectator parking is not listed.")],
+ ["A permit is required to park on campus from 6 a.m. to 6 p.m., Monday to Friday. Short-term permits are sold at stations in Lots B, K and R. The school's parking page lists the current rates.",
+  "From Highway 99W, the school's route is Main Street, then Monmouth Ave into campus.",
+  "The school's visitor pages name no hotels or restaurants, so the links below search the area."],False,
+ [("Directions","https://wouwolves.com/sports/2008/9/20/GEN_0920085417"),("Short-term parking permits","https://wou.edu/safety/parking-services/wou-parking-permit-stations-policies/")])
 NN="623 S. University Blvd, Nampa, ID 83686. The school lists all venues on or next to campus."
 U("northwest-nazarene",[V("Johnson Sports Center","Indoor sports. Check the schedule for the court.",NN,NLS),V("Elmore W. Vail Field","Baseball",NN,NLS),V("Bobby Welch Halle Field","Softball",NN,NLS),V("NNU Soccer & Lacrosse Field","Soccer, lacrosse",NN,NLS),V("Bohner Track","Track and field",NN,NLS)],
  ["The school's guide lists accessible parking on the streets and in lots at every front entrance. For other parking questions it points to Campus Safety, 208-467-8911.","The school's visiting team guide names Fairfield Inn and Suites in Nampa as the GNAC preferred hotel."],False,
  [("Visiting team guide","https://nnusports.com/sports/2026/10/22/visiting-team-guide.aspx")])
-U("cal-poly-humboldt",[V("Lumberjack Arena","Basketball, volleyball","Inside the Kinesiology Athletics building on campus. Seats about 1,850.",NLS),V("Redwood Bowl"),V("College Creek Field"),V("Humboldt Softball Field")],
- src=[("Lumberjack Arena","https://humboldtathletics.com/facilities/lumberjack-arena/1"),("Campus map (PDF)","https://humboldtathletics.com/documents/2023/12/5/campusmap.pdf")])
+HUMD="The school's drop-off address for GPS is 1951 Fieldhouse Ct, Arcata, CA 95521."
+U("cal-poly-humboldt",[V("Lumberjack Arena","Basketball, volleyball, wrestling","Inside the Kinesiology Athletics building on campus. Seats 1,850. "+HUMD,"Not named by the school. See the parking notes above."),
+ V("Redwood Bowl","Track and field","On campus. "+HUMD,"Parking is limited to designated stalls only, per the school's Redwood Bowl rules."),
+ V("College Creek Field","Soccer","On campus, surrounded by campus housing. The school's GPS parking addresses are 1 Harpst St (main lot) and Harry Griffith Hall, B St (small lot), Arcata, CA 95521.","Team buses and vans may drop off in the turnout on LK Wood but not park there. They can use the 4-hour spots on the 14th Street bridge, paid meters, or a general lot with a paid permit. Other visitors: see the parking notes above."),
+ V("Humboldt Softball Field","Softball","On campus, next to the Redwood Bowl bleachers, per the school's Redwood Bowl rules. No street address listed.",NLS)],
+ ["The school says parking on campus is extremely limited and suggests parking off campus and walking. Visitor parking needs a paid daily permit (general lots only) or a meter, Monday to Thursday 7 a.m. to 10 p.m. and Friday 7 a.m. to 5 p.m. It is not required Friday after 5 p.m. or on weekends.",
+  "Daily permits are sold at dispensers around campus, at the kiosk on Rossow Street, or in the Passport app. They are not valid at meters. Two school pages list different daily fees, so check the visitor parking page.",
+  "Meters: 10-hour meters on Rossow Street, B Street, Mill Street and Plaza Avenue at $0.75 an hour, and short-term meters on Harpst Street and in the Library lot.",
+  "Cross country and rowing home sites are not on the school's facilities page."],False,
+ [("Lumberjack Arena","https://humboldtathletics.com/facilities/lumberjack-arena/1"),("College Creek Field","https://humboldtathletics.com/facilities/college-creek-field/7"),("Visitor parking","https://www.humboldt.edu/transportation-parking/visitor-parking"),("Parking and drop-off addresses","https://www.humboldt.edu/conference-event-services/information-visitors"),("Track and field schedule","https://humboldtathletics.com/sports/mens-track-and-field/schedule"),("Softball schedule","https://humboldtathletics.com/sports/softball/schedule"),("Soccer schedule","https://humboldtathletics.com/sports/womens-soccer/schedule"),("Wrestling schedule","https://humboldtathletics.com/sports/mens-wrestling/schedule"),("Campus map (PDF)","https://humboldtathletics.com/documents/2023/12/5/campusmap.pdf")])
 DH="On the Cal State Dominguez Hills campus in Carson."
 U("cal-state-dominguez-hills",[V("Torodome","Basketball, volleyball",DH+" Use the east entrance. Bleachers seat about 2,800.","Lot 6 or Lot 7."),
  V("Toro Stadium","Soccer",DH+" Enter at the main gate.","Lot 6, east of the Dignity Health Sports Park main stadium."),
@@ -257,7 +286,23 @@ CH="G stalls, paid by the hour. The permit dispenser is near Nettleton Stadium."
 U("chico-state",[V("Art Acker Gymnasium","Basketball, volleyball","In the heart of campus. Seats 2,143. For GPS the school says to use College Dr, Chico, CA.",CH),V("Nettleton Stadium","Baseball","Off College Drive.",CH),V("University Soccer Stadium","Soccer",None,CH),V("Wildcat Softball Field","Softball",None,CH)],
  ["Permits are required Monday to Friday, 7:30 a.m. to 10 p.m. Weekends and university holidays are exempt.","G stalls are listed at $1 an hour, card only, at the dispenser or in the Passport Parking app."],False,
  [("Parking","https://chicowildcats.com/sports/2008/12/9/GEN_1209085855.aspx"),("Art Acker Gymnasium","https://chicowildcats.com/facilities/art-acker-gymnasium/4")])
-U("fresno-pacific",[V("Special Events Center","Indoor sports. Check the schedule for the court."),V("Dan Martin Stadium"),V("Ramirez Field"),V("FPU Track")],src=[("School facilities page","https://www.fpusunbirds.com/facilities")])
+FPUA="For most Sunbird events the school says to navigate to 1719 S Winery Ave, Fresno, CA 93727."
+FPUS="At the Steinert Athletic Complex on the southeast side of campus, near Hamilton Ave and Winery Ave. "+FPUA
+FPUP="Gameday parking on campus is free. Fans usually park in Lots E, F and H. Street parking on Heaton, Winery, Hamilton, Garden and Townsend is also free. Lot D is not open to the public."
+FPUG=" Lot G, off Willow Ave, is closed to the public during soccer and baseball."
+U("fresno-pacific",[V("Special Events Center","Basketball, volleyball, stunt","On the Fresno Pacific campus in southeast Fresno, at the corner of Chestnut Ave and Butler Ave. Main campus address: 1717 S. Chestnut Ave, Fresno, CA 93702. "+FPUA+" Seats 1,600.",FPUP),
+ V("Dan Martin Stadium","Baseball",FPUS+" Seats about 800 in a covered grandstand.",FPUP+FPUG),
+ V("Ramirez Field","Soccer",FPUS+" The school lists seating of 650 for Ramirez Field and the track together.",FPUP+FPUG),
+ V("FPU Track","Track and field",FPUS,FPUP),
+ V("Haak Tennis Complex","Tennis",FPUS+" Seats 200 in partly covered bleachers.",FPUP),
+ V("Sanger West High School Aquatics Complex","Water polo, swimming and diving","Off campus, at 1850 S Fowler Ave, Fresno, CA 93727. Go to the east part of the Sanger West campus, behind Sanger West High School and John F Kennedy Middle School. Seats 250.","Not listed. The school says fans must follow Sanger Unified's posted rules on that campus."),
+ V("Woodward Park","Cross country","In north Fresno, about 13.1 miles from campus. The school gives no street address here. Check the sport's schedule for each meet's location.",NLS)],
+ ["Gameday parking on campus is free. Fans usually park in Lots E, F and H. Do not park at the Stonehaven Adult Living Community across Winery Ave, where cars are towed.",
+  "Seating is general admission and tickets are sold at the door only: $10 for ages 18 and over, free for 17 and under. Conference and NCAA events can cost more.",
+  "Not allowed at the school's events: coolers, lawn chairs, umbrellas, drones, noisemakers and alcohol. Strollers can be left on the concourse but not in the seating.",
+  "Water polo, swimming and diving are at Sanger West, off campus. Cross country locations are on each schedule.",
+  "Fresno Pacific joined the CCAA for 2026-27, so older guides may list its old conference."],False,
+ [("School facilities page","https://www.fpusunbirds.com/facilities"),("Game day guide: directions, parking, tickets","https://www.fpusunbirds.com/sports/2026/11/17/gameday-at-fpu.aspx"),("Sanger West Aquatics Complex","https://www.fpusunbirds.com/facilities/sanger-west-high-school-aquatics-complex/321")])
 ME="Campus address: 1000 El Camino Real, Atherton, CA 94027."
 U("menlo",[V("Sports Pavilion","Indoor sports. Check the schedule for the court.",ME),V("Cartan",None,ME),V("Wunderlich Softball and Soccer","Softball, soccer",ME)],
  ["Menlo joined the CCAA for 2026-27, so older guides may list its old conference.","Menlo publishes a visiting team guide, linked below."],True,

@@ -471,7 +471,7 @@
   "st": "WA",
   "conf": "GNAC",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://smusaints.com",
   "src": [
    [
@@ -542,7 +542,7 @@
   "st": "OR",
   "conf": "GNAC",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://wouwolves.com",
   "src": [
    [
@@ -552,6 +552,10 @@
    [
     "Directions",
     "https://wouwolves.com/sports/2008/9/20/GEN_0920085417"
+   ],
+   [
+    "Short-term parking permits",
+    "https://wou.edu/safety/parking-services/wou-parking-permit-stations-policies/"
    ]
   ]
  },
@@ -584,7 +588,7 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://humboldtathletics.com",
   "src": [
    [
@@ -594,6 +598,34 @@
    [
     "Lumberjack Arena",
     "https://humboldtathletics.com/facilities/lumberjack-arena/1"
+   ],
+   [
+    "College Creek Field",
+    "https://humboldtathletics.com/facilities/college-creek-field/7"
+   ],
+   [
+    "Visitor parking",
+    "https://www.humboldt.edu/transportation-parking/visitor-parking"
+   ],
+   [
+    "Parking and drop-off addresses",
+    "https://www.humboldt.edu/conference-event-services/information-visitors"
+   ],
+   [
+    "Track and field schedule",
+    "https://humboldtathletics.com/sports/mens-track-and-field/schedule"
+   ],
+   [
+    "Softball schedule",
+    "https://humboldtathletics.com/sports/softball/schedule"
+   ],
+   [
+    "Soccer schedule",
+    "https://humboldtathletics.com/sports/womens-soccer/schedule"
+   ],
+   [
+    "Wrestling schedule",
+    "https://humboldtathletics.com/sports/mens-wrestling/schedule"
    ],
    [
     "Campus map (PDF)",
@@ -789,7 +821,7 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://www.fpusunbirds.com",
   "src": [
    [
@@ -799,6 +831,14 @@
    [
     "School facilities page",
     "https://www.fpusunbirds.com/facilities"
+   ],
+   [
+    "Game day guide: directions, parking, tickets",
+    "https://www.fpusunbirds.com/sports/2026/11/17/gameday-at-fpu.aspx"
+   ],
+   [
+    "Sanger West Aquatics Complex",
+    "https://www.fpusunbirds.com/facilities/sanger-west-high-school-aquatics-complex/321"
    ]
   ]
  },
