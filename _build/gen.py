@@ -183,11 +183,11 @@ D("menlo","Menlo","Menlo College","Oaks","Atherton, CA","CCAA","https://menloath
 D("san-francisco-state","San Francisco State","San Francisco State University","Gators","San Francisco, CA","CCAA","https://www.sfstategators.com",[V("San Francisco Federal Credit Union Gymnasium"),V("Cox Stadium"),V("SFSU Softball Field")])
 D("stanislaus-state","Stanislaus State","California State University, Stanislaus","Warriors","Turlock, CA","CCAA","https://www.warriorathletics.com",[],srcpath="")
 D("uc-merced","UC Merced","University of California, Merced","Bobcats","Merced, CA","CCAA","https://ucmercedbobcats.com",[V("Greg and Cathie Hostetler Court",where="Campus address: 5200 North Lake Road, Merced, CA 95343."),V("Bobcat Field")])
-D("biola","Biola","Biola University","Eagles","La Mirada, CA","PW","https://thepacwest.com",[],srcpath="")
+D("biola","Biola","Biola University","Eagles","La Mirada, CA","PW","https://athletics.biola.edu",[])
 D("concordia-irvine","Concordia Irvine","Concordia University Irvine","Golden Eagles","Irvine, CA","PW","https://cuigoldeneagles.com",[V("CU Arena",sport="Basketball, volleyball, stunt"),V("Golden Eagles Field",sport="Baseball"),V("Golden Eagles Stadium",sport="Softball"),V("Golden Eagles Field (soccer and track)",sport="Soccer, track and field, lacrosse"),V("OC Great Park",sport="Beach volleyball",where="Off campus in Irvine.")])
 D("dominican","Dominican","Dominican University of California","Penguins","San Rafael, CA","PW","https://dominicanathletics.com",[V("Castellucci Family Tennis Center",sport="Tennis")],["The school's facilities page lists only a few venues. Use the schedule to confirm where other teams play."])
 D("jessup","Jessup","Jessup University","Warriors","Rocklin, CA","PW","https://jessupathletics.com",[V("Warrior Arena",where="On campus. Campus address: 2121 University Avenue, Rocklin, CA 95765."),V("Warrior Field"),V("McBean Park",where="Off campus, per the school."),V("Foskett Regional Park")],["Jessup teams play in both Rocklin and Lincoln. Check the venue on the schedule."])
-D("point-loma","Point Loma","Point Loma Nazarene University","Sea Lions","San Diego, CA","PW","https://thepacwest.com",[],srcpath="")
+D("point-loma","Point Loma","Point Loma Nazarene University","Sea Lions","San Diego, CA","PW","https://plnusealions.com",[])
 D("vanguard","Vanguard","Vanguard University","Lions","Costa Mesa, CA","PW","https://vanguardlions.com",[V("Freed Center for Leadership & Service",where="Campus address: 55 Fair Drive, Costa Mesa, CA 92626."),V("Dean Harvey Field"),V("VU Softball Field"),V("VU Soccer Complex"),V("Huntington State Beach",sport="Beach volleyball",where="On the sand at Brookhurst Street, Huntington Beach. Not on campus.")])
 D("westmont","Westmont","Westmont College","Warriors","Santa Barbara, CA","PW","https://athletics.westmont.edu",[],["Campus address: 955 La Paz Road, Santa Barbara, CA 93108."],srcpath="")
 
@@ -304,20 +304,98 @@ U("fresno-pacific",[V("Special Events Center","Basketball, volleyball, stunt","O
   "Fresno Pacific joined the CCAA for 2026-27, so older guides may list its old conference."],False,
  [("School facilities page","https://www.fpusunbirds.com/facilities"),("Game day guide: directions, parking, tickets","https://www.fpusunbirds.com/sports/2026/11/17/gameday-at-fpu.aspx"),("Sanger West Aquatics Complex","https://www.fpusunbirds.com/facilities/sanger-west-high-school-aquatics-complex/321")])
 ME="Campus address: 1000 El Camino Real, Atherton, CA 94027."
-U("menlo",[V("Sports Pavilion","Indoor sports. Check the schedule for the court.",ME),V("Cartan",None,ME),V("Wunderlich Softball and Soccer","Softball, soccer",ME)],
- ["Menlo joined the CCAA for 2026-27, so older guides may list its old conference.","Menlo publishes a visiting team guide, linked below."],True,
+MEC="The Cartan Field lot (first right after turning onto Alejandra Avenue) or the main campus lot at 1000 El Camino Real. No parking fee."
+U("menlo",[V("Haynes-Prim Pavilion","Basketball, volleyball, wrestling",ME+" Use the main campus entrance. Seats 500. Also called the Sports Pavilion.","The Visitor Lot (right) and Student Lot (left) just inside the main entrance at 1000 El Camino Real. No parking fee."),
+ V("Cartan Field","Baseball",ME+" Natural grass.",MEC),
+ V("Wunderlich Field","Softball, soccer",ME+" Artificial turf.","The Cartan Field lot, first right on Alejandra Avenue. No parking fee."),
+ V("Menlo tennis courts","Tennis",ME+" The school's guide places the courts next to the bus parking across from Wunderlich Field. Court name not listed.",MEC)],
+ ["Parking is free for all Menlo home events. The school's visiting team guide names the lot for each venue, shown below.",
+  "Tickets must be bought online. The 2025-26 guide lists $15 general admission and $10 for non-Menlo students, alumni and seniors 62 and over.",
+  "No outside food is allowed at events where concessions are sold.",
+  "Buses use the main entrance at 1000 El Camino Real and park in the bus spaces across from Wunderlich Field, next to the tennis courts.",
+  "The guide names the Courtyard Redwood City and SpringHill Suites Belmont-Redwood Shores as the official hotels of Menlo Athletics.",
+  "Restaurants named in the guide include Mountain Mike's, Cafe Barrone, Naomi, Su Hong, Dutch Goose, Celia's and Una Mas in Menlo Park and Palo Alto. Some listings may be out of date, so check before you go.",
+  "Menlo joined the CCAA for 2026-27, so older guides may list its old conference."],False,
  [("Athletic facilities","https://menloathletics.com/sports/2023/1/4/5233_133173257191790416.aspx"),("Visiting team guide (PDF)","https://menloathletics.com/documents/2026/1/27/2025-26_Visiting_Team_Guide.pdf"),("Maps and directions","https://www.menlo.edu/about/maps-directions/")])
-U("san-francisco-state",[V("San Francisco Federal Credit Union Gymnasium","Basketball, volleyball, wrestling","At the heart of campus, at Don Nasser Family Plaza.",NL),V("Cox Stadium","Soccer, track and field","In the north part of campus, behind the gymnasium. Seats 5,565.",NL),V("SFSU Softball Field","Softball",None,NL)],
- ["The school sends visitors to its parking and transportation site for where to park. It is linked below."],True,
- [("Cox Stadium","https://sfstategators.com/facilities/cox-stadium/2"),("Parking and transportation","https://parking.sfsu.edu/")])
-U("uc-merced",[V("Greg and Cathie Hostetler Court","Basketball, volleyball","Inside the Joseph Edward Gallo Recreation and Wellness Center. Campus address: 5200 North Lake Road, Merced, CA 95343. Seats 600.",NL),V("Bobcat Field")],
- src=[("Hostetler Court","https://ucmercedbobcats.com/facilities/greg-and-cathie-hostetler-court/2"),("Visitor parking","https://taps.ucmerced.edu/permits/visitorsvendors")])
+SFW="On the SF State campus, 1600 Holloway Avenue, San Francisco, CA 94132."
+SFP="The school suggests the main parking garage (Lot 19/20), entered from State Drive off Lake Merced Boulevard. Pay with the PayByPhone app."
+U("san-francisco-state",[V("San Francisco Federal Credit Union Gymnasium","Basketball, volleyball, wrestling",SFW+" At the heart of campus, at Don Nasser Family Plaza.",SFP+" Lot 6 near the gym needs a special permit on weekdays before 5 p.m."),
+ V("Cox Stadium","Soccer, track and field",SFW+" In the north part of campus, behind the gymnasium. Seats 5,565.",SFP+" Lot 6 near the stadium needs a special permit on weekdays before 5 p.m."),
+ V("SFSU Softball Field","Softball",SFW+" Along Font Boulevard, behind the Mashouf Wellness Center.",SFP),
+ V("Speedway Meadow","Cross country","In Golden Gate Park, 371 Chain of Lakes Dr E, San Francisco, CA 94122. Not on campus. Home of the SF State Invitational. There is no sign for the meadow.","The meadow runs back from the parking lot on the east side of 41st Avenue / Chain of Lakes Boulevard, between MLK and JFK Drives. The lot is visible from the street.")],
+ ["A valid daily or semester permit is needed in every campus lot at all times. After 5 p.m. and on weekends, all lots are open to the public, but you still need a paid permit. Daily permits are sold only through PayByPhone.",
+  "The school says athletics has no control over parking, and rules are enforced every day.",
+  "By transit, the Muni Metro M Ocean View line stops at San Francisco State University station (19th Avenue and Holloway).",
+  "The school's visitor pages name no hotels or restaurants, so the links below search the area."],False,
+ [("Cox Stadium","https://sfstategators.com/facilities/cox-stadium/2"),("Gymnasium","https://sfstategators.com/facilities/san-francisco-federal-credit-union-gymnasium-at-don-nasser-family-plaza/30"),("Softball field","https://sfstategators.com/facilities/sfsu-softball-field/4"),("Speedway Meadow","https://sfstategators.com/facilities/speedway-meadow-at-golden-gate-park/21"),("Game parking and transit (ticket page)","https://tickets.sfstategators.com/event/sfsu-basketball-vs-stanislaus-state-xdewsq"),("Visitor parking","https://www.sfsu.edu/departments/parking-and-transportation/visitors-and-maps"),("Campus maps and directions","https://www.sfsu.edu/student-experience/our-san-francisco-campus/campus-maps-directions"),("Parking and transportation","https://parking.sfsu.edu/")])
+STW="On the Stanislaus State campus, One University Circle, Turlock, CA 95382."
+U("stanislaus-state",[V("Ed & Bertha Fitzpatrick Arena","Basketball, volleyball",STW,"Lot 8, directly in front of the arena. Free on event days."),
+ V("Warrior Stadium (Al Brenda Track)","Soccer, track and field",STW+" In the northeast corner of campus at Geer Road and Christoffersen Parkway.","Lot 8. Free on event days. Do not park in Lot 10, next to the Student Recreation Center."),
+ V("Warrior Baseball Field","Baseball",STW,"Lot 7, across from the baseball complex entrance. Free on event days. Do not park in Lot 10."),
+ V("Warrior Softball Field","Softball",STW+" Behind Fitzpatrick Arena and across from Warrior Stadium, in the northeast corner of campus. About 100 seats.","Lot 8. Free on event days. Do not park in Lot 10."),
+ V("Stan State Tennis Courts","Tennis",STW+" Next to Residential Life Village III, across the street from the baseball field.","Lot 7, next to the courts. Free on event days.")],
+ ["Parking is free on event days in the lot the school names for each venue. For any event, do not park in Teague Park's lot, and for soccer, track and softball do not park in Lot 10.",
+  "Team buses and vans for baseball and softball park along the curb on Merced Way in the spaces marked with blue signs.",
+  "Hotels the school lists as preferred: Hampton Inn, Holiday Inn Express and Fairfield Inn, all in Turlock.",
+  "Restaurants it lists as preferred: Dust Bowl Tap Room, Jimmy John's, Dean's Pizza, Starbucks, Latif's and Togo's, all in Turlock.",
+  "The parking details come from the school's 2023-24 visitor guide. Check the lot signs for changes."],False,
+ [("Facilities","https://warriorathletics.com/sports/2015/5/20/GEN_0520152355.aspx"),("Visitor's guide","https://warriorathletics.com/sports/2023/6/27/2023-24-visitors-guide.aspx"),("Parking by venue (PDF)","https://warriorathletics.com/documents/2023/6/27/parking_info.pdf"),("Preferred dining and lodging","https://warriorathletics.com/sports/2023/6/27/dining-and-entertainment.aspx"),("Campus address","https://www.csustan.edu/")])
+UMW="On the UC Merced campus, 5200 North Lake Road, Merced, CA 95343."
+UMP="Hourly visitor permits for any unmarked space in the Bellevue and Scholars lots, from pay stations that take cards only."
+U("uc-merced",[V("Greg and Cathie Hostetler Court","Basketball, volleyball","Inside the Joseph Edward Gallo Recreation and Wellness Center. "+UMW+" Seats 600. The accessible drop-off is on Muir Pass.",UMP),
+ V("Bobcat Field","Soccer",UMW+" On the west side of campus, next to Scholars Lot. Bleachers and lawn seating. The accessible drop-off is at the southwest entrance near Scholars Lot.",UMP),
+ V("Aquatics Center","Water polo",UMW+" Next to the Recreation Fields and the Health and Athletics Center. Enter between the two buildings.",UMP+" The school says the center is easily reached from the Bellevue lot.")],
+ ["Visitor parking needs an hourly permit from the pay stations in the Bellevue and Scholars lots. They take cards only, and sales are final.",
+  "From Highway 99, the school's route to the main entrance is via Bellevue Road or Yosemite Avenue, then Lake Road and Scholars Lane.",
+  "Not allowed at events: alcohol, animals, bicycles and skateboards, drones, glass or metal containers, noisemakers, and strollers in the general seating.",
+  "The school's guide recommends the Holiday Inn Express & Suites Merced. It also lists more than 40 Merced restaurants; the guide is linked below.",
+  "Cross country and track home sites: Not listed on the school's facilities page.",
+  "These details come from the school's 2023-24 visiting team guide. Check the parking site for current rules."],False,
+ [("Hostetler Court","https://ucmercedbobcats.com/facilities/greg-and-cathie-hostetler-court/2"),("Bobcat Field","https://ucmercedbobcats.com/facilities/bobcat-field/5"),("Aquatics Center","https://ucmercedbobcats.com/facilities/aquatics-center/7"),("Visiting team guide (PDF)","https://ucmercedbobcats.com/documents/2024/1/19/Visiting_Team_Guide_2023-2024__1_.pdf"),("Visitor parking","https://taps.ucmerced.edu/permits/visitorsvendors")])
+BW="On the Biola campus, 13800 Biola Avenue, La Mirada, CA 90639."
+BRS="Lot R (below the soccer field) or Parking Structure S (behind the baseball field). Free."
+U("biola",[V("Chase Gymnasium","Basketball, volleyball",BW+" Seats 2,400 for basketball and 1,400 for volleyball.",BRS),
+ V("Al Barbour Field","Soccer, track and field",BW+" Built over a parking garage. Seats 500, with room for about 1,000 standing.",BRS),
+ V("Eagles Diamond","Baseball",BW+" Seats 125.","Parking Structure S or Lots E, F or H. Free."),
+ V("Freedom Field","Softball",BW+" In the southwest corner of campus.","Lot C. Free."),
+ V("Biola Tennis Center","Tennis",BW,"Lot C. Free."),
+ V("Lansing Pool","Swimming and diving",BW+" Just south of Chase Gymnasium. Some meets are also held at Splash! across La Mirada Blvd.","Lots R, E, F or H, or Parking Structure S. Free."),
+ V("Splash! La Mirada Regional Aquatics Center","Water polo","13806 La Mirada Blvd, La Mirada, CA 90638, across the street from campus. Enter through the wide gate on the southwest corner of the pool deck.","Free parking at the facility.")],
+ ["Parking on campus is free. If the gatehouse at the Biola Avenue or La Mirada Blvd entrance is staffed, get a guest parking pass there. If the gates are down, use the intercom.",
+  "Tickets are sold online or at the venue: $12 for adults, $10 for seniors 55 and over and teens 13 to 18, and free for children 12 and under, per the school's 2026-27 guide.",
+  "Do not park in red zones or reserved spaces. Buses drop off and park in the bus zone between Lot R and Parking Structure S, alongside Lansing Pool.",
+  "The school's guide names the Hilton Buena Park-Anaheim as its hotel.",
+  "Restaurants named in the guide: Chick-fil-A, In-N-Out and The Habit in La Mirada, Panera Bread in La Mirada, and Jersey Mike's and Red Robin in La Habra.",
+  "Cross country home site: Not listed on the school's facilities page."],False,
+ [("Visiting team guide 2026-27 (PDF)","https://athletics.biola.edu/documents/2026/8/12/26-27_Visiting_Team_Guide.pdf"),("Chase Gymnasium","https://athletics.biola.edu/facilities/chase-gymnasium/2"),("Al Barbour Field","https://athletics.biola.edu/facilities/al-barbour-field/3"),("Splash! Aquatics Center","https://athletics.biola.edu/facilities/splash-la-mirada-regional-aquatics-center/13")])
 U("concordia-irvine",[V("CU Arena","Basketball, volleyball, stunt","On the Concordia campus in Irvine.","The Visitor/Student Lot, reached from Concordia East."),V("Golden Eagles Field","Baseball",None,"The Visitor/Student Lot."),V("Golden Eagles Stadium","Softball",None,"The Visitor/Student Lot."),V("Golden Eagles Field (soccer and track)","Soccer, track and field, lacrosse",None,"The Visitor/Student Lot."),V("OC Great Park","Beach volleyball","Off campus in Irvine.",NLS)],
  ["From the 405, the school's route is the University/Jeffrey exit south, left on Ridgeline, then right on Concordia East.","The school's visitor guide does not mention parking permits or fees, so read the lot signs."],False,
  [("Visitors guide","https://cuigoldeneagles.com/sports/2015/5/14/Visitors_Guide.aspx")])
-U("dominican",[V("Conlan Recreation Center","Indoor sports. Check the schedule for the court.","1475 Grand Avenue, San Rafael, CA 94901.",NL),V("John F. Allen Athletics Complex","Check the schedule for which teams play here.","890 Belle Avenue, San Rafael, CA 94901.",NL),V("Castellucci Family Tennis Center","Tennis")],
- ["The two main venues are at different addresses. Check the schedule before you set your map.","Dominican publishes a visitor guide, linked below."],True,
- [("Directions","https://dominicanathletics.com/sports/2012/12/17/GEN_1217120017"),("Visitor guide (PDF)","https://dominicanathletics.com/documents/2021/8/5/visitorsGuide-2324.pdf")])
+DC="The Conlan Center lot at Grand and Acacia Avenues. Free for athletics events."
+DA="The lot at Grand and Belle Avenues. Free for athletics events."
+DAC="At the John F. Allen Athletics Complex, 890 Belle Avenue, San Rafael, CA 94901."
+U("dominican",[V("Conlan Recreation Center","Basketball, volleyball","1475 Grand Avenue, San Rafael, CA 94901. Seats over 1,000.",DC),
+ V("Kennelly Field","Soccer, lacrosse",DAC+" Turf field with home and away bleachers.",DA),
+ V("Penguin Field","Softball",DAC,DA),
+ V("Castellucci Family Tennis Center","Tennis",DAC+" Six courts with a viewing area.",DA)],
+ ["Dominican's two venue sites have different addresses and lots. Check the schedule, then set your map to the Conlan Center (1475 Grand Ave) or the Allen Complex (890 Belle Ave).",
+  "Hotels named in the school's visitor guide with a Dominican rate: Four Points by Sheraton San Rafael, Embassy Suites San Rafael Marin County, AC Hotel San Rafael, Best Western PLUS Novato Oaks Inn and Corte Madera Inn.",
+  "Restaurants named in the guide include Sol Food, San Rafael Joe's, Celia's, Taqueria San Jose, Yet Wah and Phyllis Giant Burgers in San Rafael.",
+  "The visitor guide is dated 2023-24, so rates and listings may have changed."],False,
+ [("Directions","https://dominicanathletics.com/sports/2012/12/17/GEN_1217120017"),("Visitor guide (PDF)","https://dominicanathletics.com/documents/2021/8/5/visitorsGuide-2324.pdf"),("Kennelly Field","https://dominicanathletics.com/facilities/kennelly-field/10"),("Penguin Field","https://dominicanathletics.com/facilities/penguin-field/128"),("Tennis center","https://dominicanathletics.com/facilities/castellucci-family-tennis-center/12")])
+PLW="On the Point Loma campus, 3900 Lomaland Drive, San Diego, CA 92106. The entrance is at the top of the hill on Lomaland Drive."
+PLP="Not listed for athletic events. The school's parking page says visitors stop at the Welcome Center at the Lomaland Drive entrance for a one-day visitor permit."
+U("point-loma",[V("Golden Gymnasium","Basketball, volleyball",PLW+" Seats 1,750.",PLP),
+ V("Carroll B. Land Stadium","Baseball",PLW+" On the ocean cliffs.",PLP),
+ V("PLNU Soccer Field","Soccer",PLW,PLP),
+ V("PLNU Tennis Courts","Tennis",PLW+" Six courts.",PLP),
+ V("PLNU Track and Field","Track and field",PLW,PLP)],
+ ["Every car on the Point Loma campus needs a valid permit, and cars without one can be cited or towed. Visitors get a one-day permit at the Welcome Center at the Lomaland Drive entrance.",
+  "There is no bus parking on campus. Buses must stop at the Welcome Center for directions to the loading area, then leave and come back.",
+  "The city lot on Lomaland Drive is run by the City of San Diego and has a four-hour limit.",
+  "From I-5 or I-8, the school's route is Rosecrans (Highway 209) south, right on Canon Street, left on Catalina Boulevard, then right on Lomaland Drive.",
+  "The school's visitor pages name no hotels or restaurants, so the links below search the area."],False,
+ [("Directions","https://plnusealions.com/sports/2010/8/2/GEN_0802103747.aspx"),("Parking and driving","https://www.pointloma.edu/offices/public-safety/parking-driving"),("Golden Gymnasium","https://plnusealions.com/facilities/golden-gymnasium/6"),("Tennis courts","https://plnusealions.com/facilities/plnu-tennis-courts/9")])
 JE="2121 University Ave, Rocklin, CA 95765."; JP="The back lot, past the on-campus apartments."
 U("jessup",[V("Warrior Arena","Basketball, volleyball, stunt",JE,JP),V("Warrior Field",None,JE,JP),V("McBean Park","Check the schedule for which games are here.","Off campus, per the school.",NLS),V("Foskett Regional Park","Check the schedule for which games are here.","Off campus.",NLS)],
  ["Jessup teams play in both Rocklin and Lincoln. Check the venue on the schedule."],False,
@@ -327,9 +405,13 @@ U("vanguard",[V("Freed Center for Leadership & Service","Indoor sports, includin
  ["Park only in painted stalls. Visitor stalls need a visitor permit.","Parking on Vanguard Way is limited on Thursday mornings for street sweeping."],False,
  [("Parking information","https://vanguardlions.com/sports/2023/1/3/2946_133172544571745905.aspx")])
 WM="Westmont campus, 955 La Paz Road, Santa Barbara, CA 93108."
-U("westmont",[V("Hugh R. Murchison Gymnasium","Basketball, volleyball",WM,NL),V("Thorrington Field","Soccer",WM,NL),V("Russell Carr Field","Baseball",WM,NL),V("Westmont Track","Track and field, cross country",WM,NL)],
- ["The school's directions use the Cold Springs entrance, reached from Cold Spring Road."],True,
- [("Athletic facilities","https://athletics.westmont.edu/sports/2024/7/19/westmont-athletic-facilities-test.aspx"),("Directions","https://athletics.westmont.edu/sports/2016/11/22/directions.aspx")])
+WMP="Not listed by the school for athletic events."
+U("westmont",[V("Hugh R. Murchison Gymnasium","Basketball, volleyball",WM,WMP),V("Thorrington Field","Soccer",WM,WMP),V("Russell Carr Field","Baseball",WM,WMP),V("Westmont Track","Track and field, cross country",WM,WMP),
+ V("Abbott Tennis Courts","Tennis",WM,WMP),V("Tom and Meg Names Aquatic Center","Women's swimming",WM,WMP)],
+ ["Westmont has no visitor permit kiosks or machines. Campus Safety leaves a notice on a visitor's windshield, which serves as a temporary pass for that date. Park only in marked stalls, never in red zones or on landscaping.",
+  "The school's directions use the Cold Springs entrance, reached from Cold Spring Road. It says the Hermosillo Road exit is not recommended for buses.",
+  "The school's lodging page links the Ramada Santa Barbara and a Best Western Plus hotel."],False,
+ [("Athletic facilities","https://athletics.westmont.edu/sports/2024/7/19/westmont-athletic-facilities-test.aspx"),("Directions","https://athletics.westmont.edu/sports/2016/11/22/directions.aspx"),("Vehicle regulations","https://www.westmont.edu/physical-plant/campus-safety/vehicle-regulations"),("Lodging","https://athletics.westmont.edu/sports/2016/11/23/lodging.aspx"),("Campus address","https://www.westmont.edu/terms-and-conditions"),("Campus map","https://www.westmont.edu/westmont-campus-map")])
 STN={"WA":"Washington","OR":"Oregon","ID":"Idaho","CA":"California"}
 CONF={"NWC":"Northwest Conference","SCIAC":"SCIAC","C2C":"Coast-to-Coast","GNAC":"GNAC","CCAA":"CCAA","PW":"PacWest"}
 DIV={"NWC":"D3","SCIAC":"D3","C2C":"D3","GNAC":"D2","CCAA":"D2","PW":"D2"}

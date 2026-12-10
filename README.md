@@ -45,20 +45,9 @@ Sponsors and ads never change the facts in a guide.
 
 Every fact comes from the school's own website or its conference's, and each page links its sources. If a fact cannot be found, the page says "Not listed". Never guess an address, a parking lot, a price or a hotel.
 
-## Pages that still need work (8)
+## Pages that still need work (0)
 
-These are marked "Partial listing". For each one, open the school's facilities, directions and parking pages, then in `gen.py` fill in what is missing: which sports use each venue, the address, and where visitors park. Add each page you used to that school's sources. When a school is complete, set `basic=False` for it.
-
-- Menlo (Atherton, CA, CCAA): `menlo/` · start at https://menloathletics.com
-- San Francisco State (San Francisco, CA, CCAA): `san-francisco-state/` · start at https://www.sfstategators.com/facilities
-- Stanislaus State (Turlock, CA, CCAA): `stanislaus-state/` · start at https://www.warriorathletics.com
-- UC Merced (Merced, CA, CCAA): `uc-merced/` · start at https://ucmercedbobcats.com/facilities
-- Biola (La Mirada, CA, PW): `biola/` · start at https://thepacwest.com
-- Dominican (San Rafael, CA, PW): `dominican/` · start at https://dominicanathletics.com/facilities
-- Point Loma (San Diego, CA, PW): `point-loma/` · start at https://thepacwest.com
-- Westmont (Santa Barbara, CA, PW): `westmont/` · start at https://athletics.westmont.edu
-
-Stanislaus State, Biola and Point Loma have no venues yet. Biola and Point Loma also have no school site link: find each school's official athletics site and replace the conference link.
+All 46 school pages are complete (`basic=False`). Some facts the schools do not publish are marked "Not listed". To fix or update a page, open that school's facilities, directions and parking pages, edit its data in `gen.py`, and add each page you used to that school's sources. If a school becomes partial again, set `basic=True` and update the counts in test 16.
 
 ## After the site has a public address
 

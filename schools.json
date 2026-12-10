@@ -850,7 +850,7 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://menloathletics.com",
   "src": [
    [
@@ -879,7 +879,7 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://www.sfstategators.com",
   "src": [
    [
@@ -889,6 +889,30 @@
    [
     "Cox Stadium",
     "https://sfstategators.com/facilities/cox-stadium/2"
+   ],
+   [
+    "Gymnasium",
+    "https://sfstategators.com/facilities/san-francisco-federal-credit-union-gymnasium-at-don-nasser-family-plaza/30"
+   ],
+   [
+    "Softball field",
+    "https://sfstategators.com/facilities/sfsu-softball-field/4"
+   ],
+   [
+    "Speedway Meadow",
+    "https://sfstategators.com/facilities/speedway-meadow-at-golden-gate-park/21"
+   ],
+   [
+    "Game parking and transit (ticket page)",
+    "https://tickets.sfstategators.com/event/sfsu-basketball-vs-stanislaus-state-xdewsq"
+   ],
+   [
+    "Visitor parking",
+    "https://www.sfsu.edu/departments/parking-and-transportation/visitors-and-maps"
+   ],
+   [
+    "Campus maps and directions",
+    "https://www.sfsu.edu/student-experience/our-san-francisco-campus/campus-maps-directions"
    ],
    [
     "Parking and transportation",
@@ -904,12 +928,32 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://www.warriorathletics.com",
   "src": [
    [
     "School athletics site",
     "https://www.warriorathletics.com"
+   ],
+   [
+    "Facilities",
+    "https://warriorathletics.com/sports/2015/5/20/GEN_0520152355.aspx"
+   ],
+   [
+    "Visitor's guide",
+    "https://warriorathletics.com/sports/2023/6/27/2023-24-visitors-guide.aspx"
+   ],
+   [
+    "Parking by venue (PDF)",
+    "https://warriorathletics.com/documents/2023/6/27/parking_info.pdf"
+   ],
+   [
+    "Preferred dining and lodging",
+    "https://warriorathletics.com/sports/2023/6/27/dining-and-entertainment.aspx"
+   ],
+   [
+    "Campus address",
+    "https://www.csustan.edu/"
    ]
   ]
  },
@@ -921,7 +965,7 @@
   "st": "CA",
   "conf": "CCAA",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://ucmercedbobcats.com",
   "src": [
    [
@@ -931,6 +975,18 @@
    [
     "Hostetler Court",
     "https://ucmercedbobcats.com/facilities/greg-and-cathie-hostetler-court/2"
+   ],
+   [
+    "Bobcat Field",
+    "https://ucmercedbobcats.com/facilities/bobcat-field/5"
+   ],
+   [
+    "Aquatics Center",
+    "https://ucmercedbobcats.com/facilities/aquatics-center/7"
+   ],
+   [
+    "Visiting team guide (PDF)",
+    "https://ucmercedbobcats.com/documents/2024/1/19/Visiting_Team_Guide_2023-2024__1_.pdf"
    ],
    [
     "Visitor parking",
@@ -946,12 +1002,28 @@
   "st": "CA",
   "conf": "PW",
   "div": "D2",
-  "basic": true,
-  "site": "https://thepacwest.com",
+  "basic": false,
+  "site": "https://athletics.biola.edu",
   "src": [
    [
-    "School athletics site",
-    "https://thepacwest.com"
+    "School facilities page",
+    "https://athletics.biola.edu/facilities"
+   ],
+   [
+    "Visiting team guide 2026-27 (PDF)",
+    "https://athletics.biola.edu/documents/2026/8/12/26-27_Visiting_Team_Guide.pdf"
+   ],
+   [
+    "Chase Gymnasium",
+    "https://athletics.biola.edu/facilities/chase-gymnasium/2"
+   ],
+   [
+    "Al Barbour Field",
+    "https://athletics.biola.edu/facilities/al-barbour-field/3"
+   ],
+   [
+    "Splash! Aquatics Center",
+    "https://athletics.biola.edu/facilities/splash-la-mirada-regional-aquatics-center/13"
    ]
   ]
  },
@@ -984,7 +1056,7 @@
   "st": "CA",
   "conf": "PW",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://dominicanathletics.com",
   "src": [
    [
@@ -998,6 +1070,18 @@
    [
     "Visitor guide (PDF)",
     "https://dominicanathletics.com/documents/2021/8/5/visitorsGuide-2324.pdf"
+   ],
+   [
+    "Kennelly Field",
+    "https://dominicanathletics.com/facilities/kennelly-field/10"
+   ],
+   [
+    "Penguin Field",
+    "https://dominicanathletics.com/facilities/penguin-field/128"
+   ],
+   [
+    "Tennis center",
+    "https://dominicanathletics.com/facilities/castellucci-family-tennis-center/12"
    ]
   ]
  },
@@ -1034,12 +1118,28 @@
   "st": "CA",
   "conf": "PW",
   "div": "D2",
-  "basic": true,
-  "site": "https://thepacwest.com",
+  "basic": false,
+  "site": "https://plnusealions.com",
   "src": [
    [
-    "School athletics site",
-    "https://thepacwest.com"
+    "School facilities page",
+    "https://plnusealions.com/facilities"
+   ],
+   [
+    "Directions",
+    "https://plnusealions.com/sports/2010/8/2/GEN_0802103747.aspx"
+   ],
+   [
+    "Parking and driving",
+    "https://www.pointloma.edu/offices/public-safety/parking-driving"
+   ],
+   [
+    "Golden Gymnasium",
+    "https://plnusealions.com/facilities/golden-gymnasium/6"
+   ],
+   [
+    "Tennis courts",
+    "https://plnusealions.com/facilities/plnu-tennis-courts/9"
    ]
   ]
  },
@@ -1072,7 +1172,7 @@
   "st": "CA",
   "conf": "PW",
   "div": "D2",
-  "basic": true,
+  "basic": false,
   "site": "https://athletics.westmont.edu",
   "src": [
    [
@@ -1086,6 +1186,22 @@
    [
     "Directions",
     "https://athletics.westmont.edu/sports/2016/11/22/directions.aspx"
+   ],
+   [
+    "Vehicle regulations",
+    "https://www.westmont.edu/physical-plant/campus-safety/vehicle-regulations"
+   ],
+   [
+    "Lodging",
+    "https://athletics.westmont.edu/sports/2016/11/23/lodging.aspx"
+   ],
+   [
+    "Campus address",
+    "https://www.westmont.edu/terms-and-conditions"
+   ],
+   [
+    "Campus map",
+    "https://www.westmont.edu/westmont-campus-map"
    ]
   ]
  }

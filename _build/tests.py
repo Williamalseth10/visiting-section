@@ -52,7 +52,7 @@ with sync_playwright() as p:
     pg.click('#clearteam'); pg.wait_for_timeout(100)
     t("15 Change team clears the list",pg.locator('#trips').is_hidden() and pg.evaluate('document.getElementById("team").value')=="")
     hu=pg.evaluate('document.querySelectorAll(".view .headsup").length'); pb=pg.evaluate('document.querySelectorAll(".view .basic").length')
-    t("16 Complete pages lead with a heads-up, partial pages are flagged",hu==38 and pb==8,f"{hu} {pb}")
+    t("16 Complete pages lead with a heads-up, partial pages are flagged",hu==46 and pb==0,f"{hu} {pb}")
     pg.set_viewport_size({'width':1280,'height':900}); pg.goto(A+'#willamette'); pg.wait_for_timeout(200); wide=pg.evaluate('document.documentElement.scrollWidth')<=1280 and pg.locator('#v-willamette .venue').first.is_visible()
     pg.emulate_media(color_scheme='dark'); pg.wait_for_timeout(100); bg=pg.evaluate('getComputedStyle(document.body).backgroundColor'); fg=pg.evaluate('getComputedStyle(document.body).color'); pg.emulate_media(color_scheme='light')
     t("17 Works on a laptop screen and in dark mode",wide and bg!=fg and bg=="rgb(13, 21, 17)",bg+" "+fg)
