@@ -444,6 +444,8 @@ DEST={}  # optional per-venue Directions destinations (off-campus venues with a 
 DEST[("cal-poly-humboldt","Beau Pre Golf Club")]="1777 Norton Road, McKinleyville, CA"
 DEST[("stanislaus-state","Turlock Golf & Country Club")]="10532 N. Golf Link Rd., Turlock, CA 95380"
 STAY={}  # HQ-HOTELS-1218-A private draft: per-school lodging paragraph shown in "Staying over" (trusted HTML, links included)
+# HQ-CA-LINKS-1218: Booking city pages for slugs whose Booking search landed on the wrong place; all other slugs keep the search link.
+HOTEL_HREF={"menlo":"https://www.booking.com/city/us/atherton.html","biola":"https://www.booking.com/city/us/la-mirada.html"}
 STAY["saint-martins"]='The school&#x27;s 2025-26 visitor guide lists these hotels in Lacey and Olympia: DoubleTree by Hilton Olympia Downtown Capitol District (the guide calls it the GNAC preferred hotel), Holiday Inn Express, Hampton Inn &amp; Suites, La Quinta Inn, Candlewood Suites, Ramada and Comfort Inn. That&#x27;s the school&#x27;s list, not ours. See the <a href="https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf" target="_blank" rel="noopener" style="text-decoration:underline">visitor guide 2025-26 (PDF)</a>, or search below.'
 STAY["western-oregon"]='Places to stay named on the school&#x27;s admissions visit page (the school&#x27;s list, not ours): The Independence Hotel (the page gives discount code WOUFAM), The College Inn and MaMere&#x27;s Guest House, all within 10 minutes of campus. See the school&#x27;s <a href="https://wou.edu/admission/visit/" target="_blank" rel="noopener" style="text-decoration:underline">admissions visit page</a> for its links to each place, or search below.'
 STAY["northwest-nazarene"]='The school&#x27;s visiting team guide names Fairfield Inn and Suites in Nampa as the GNAC preferred hotel. The same guide also lists Hampton Inn &amp; Suites, Holiday Inn Express &amp; Suites and Best Western Plus Peppertree Nampa Civic Center Inn in Nampa. That&#x27;s the school&#x27;s list, not ours. See the <a href="https://nnusports.com/sports/2026/10/22/visiting-team-guide.aspx" target="_blank" rel="noopener" style="text-decoration:underline">visiting team guide</a>, or search below.'
@@ -470,11 +472,12 @@ def school(s,home):
     ad=f'<aside class="ad"><p class="sport">Advertisement</p>{AD_SNIPPET}</aside>' if ADS_ON else ""
     src="".join(f'<li><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for t,u in s["src"])
     city=q(s["city"])
+    hotel_href=HOTEL_HREF.get(s["slug"], f"https://www.booking.com/searchresults.html?ss={city}")
     return f'''<div class="spg" data-school="{e(s["name"])}"><a class="back" href="{home}">All schools</a>
 <header class="sh"><p class="exit">Visiting</p><h1>{e(s["name"])}</h1><p class="sub">{e(s["full"])} {e(s["nick"])}</p><p class="chips"><span class="chip st">{STN[s["st"]]}</span><span class="chip">{e(s["city"])}</span><span class="chip">{CONF[s["conf"]]}</span><span class="chip">{DN[s["div"]]}</span></p>{BASIC if s["basic"] else ""}</header>
 {heads}<h2>Venues and parking</h2>{picker}<div class="venues">{v}</div>
 <div class="two"><section><h2>Staying over</h2><p>Book close to the venue you are actually going to. Some sports play off campus.</p>{f'<p class="stay">{STAY[s["slug"]]}</p>' if s["slug"] in STAY else ""}
-<p class="btns"><a class="btn hotel" data-city="{e(s["city"])}" href="https://www.booking.com/searchresults.html?ss={city}" target="_blank" rel="noopener">Hotels in {e(s["city"].split(",")[0])}</a>
+<p class="btns"><a class="btn hotel" data-city="{e(s["city"])}" href="{e(hotel_href)}" target="_blank" rel="noopener">Hotels in {e(s["city"].split(",")[0])}</a>
 <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query={q("restaurants near "+s["full"]+" "+s["city"])}" target="_blank" rel="noopener">Food near campus</a></p></section>
 <section><h2>Can't make the trip?</h2><p>{STREAM[s["conf"]]}</p><p class="btns">{'<a class="btn alt" href="https://www.flocollege.com" target="_blank" rel="noopener">FloCollege</a> ' if s["conf"] in("NWC","SCIAC") else ''}<a class="btn alt" href="{s["site"]}" target="_blank" rel="noopener">{e(s["nick"])} schedule</a></p></section></div>
 {gtk}
