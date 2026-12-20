@@ -443,10 +443,14 @@ def toks(sp):
 DEST={}  # optional per-venue Directions destinations (off-campus venues with a sourced street address)
 DEST[("cal-poly-humboldt","Beau Pre Golf Club")]="1777 Norton Road, McKinleyville, CA"
 DEST[("stanislaus-state","Turlock Golf & Country Club")]="10532 N. Golf Link Rd., Turlock, CA 95380"
+DEST[("pacific-lutheran","Sparks Stadium")]="601 7th Ave SW, Puyallup, WA 98371"
+DEST[("jessup","McBean Park")]="65 McBean Park Drive, Lincoln, CA 95648"
+DEST[("jessup","Foskett Regional Park")]="1911 Finney Way, Lincoln, CA 95648"
+DEST[("vanguard","Huntington State Beach")]="Huntington State Beach, Brookhurst Street, Huntington Beach, CA"
 STAY={}  # HQ-HOTELS-1218-A private draft: per-school lodging paragraph shown in "Staying over" (trusted HTML, links included)
 # HQ-CA-LINKS-1218: Booking city pages for slugs whose Booking search landed on the wrong place; all other slugs keep the search link.
 # GB-63 (William approved Dec 19, 2026 11:29 PM and 11:31 PM PT): extra hotel links for the off-campus city named on 4 guides.
-EXTRA_HOTELS={"cal-poly-humboldt":["McKinleyville, CA"],"jessup":["Lincoln, CA"],"pacific-lutheran":["Puyallup, WA"],"vanguard":["Huntington Beach, CA"]}
+EXTRA_HOTELS={"cal-poly-humboldt":["McKinleyville, CA","Eureka, CA"],"jessup":["Lincoln, CA"],"pacific-lutheran":["Puyallup, WA"],"vanguard":["Huntington Beach, CA"]}
 HOTEL_HREF={"menlo":"https://www.booking.com/city/us/atherton.html","biola":"https://www.booking.com/city/us/la-mirada.html"}
 STAY["saint-martins"]='The school&#x27;s 2025-26 visitor guide lists these hotels in Lacey and Olympia: DoubleTree by Hilton Olympia Downtown Capitol District (the guide calls it the GNAC preferred hotel), Holiday Inn Express, Hampton Inn &amp; Suites, La Quinta Inn, Candlewood Suites, Ramada and Comfort Inn. That&#x27;s the school&#x27;s list, not ours. See the <a href="https://smusaints.com/documents/2025/10/3/Visitor_Guide_2025-2026.pdf" target="_blank" rel="noopener" style="text-decoration:underline">visitor guide 2025-26 (PDF)</a>, or search below.'
 STAY["western-oregon"]='Places to stay named on the school&#x27;s admissions visit page (the school&#x27;s list, not ours): The Independence Hotel (the page gives discount code WOUFAM), The College Inn and MaMere&#x27;s Guest House, all within 10 minutes of campus. See the school&#x27;s <a href="https://wou.edu/admission/visit/" target="_blank" rel="noopener" style="text-decoration:underline">admissions visit page</a> for its links to each place, or search below.'
