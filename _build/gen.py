@@ -474,9 +474,9 @@ def school(s,home):
     city=q(s["city"])
     hotel_href=HOTEL_HREF.get(s["slug"], f"https://www.booking.com/searchresults.html?ss={city}")
     return f'''<div class="spg" data-school="{e(s["name"])}"><a class="back" href="{home}">All schools</a>
-<header class="sh"><p class="exit">Visiting</p><h1>{e(s["name"])}</h1><p class="sub">{e(s["full"])} {e(s["nick"])}</p><p class="chips"><span class="chip st">{STN[s["st"]]}</span><span class="chip">{e(s["city"])}</span><span class="chip">{CONF[s["conf"]]}</span><span class="chip">{DN[s["div"]]}</span></p>{BASIC if s["basic"] else ""}</header>
+<header class="sh"><p class="exit">Visiting</p><h1>{e(s["name"])}</h1><p class="sub">{e(s["full"])} {e(s["nick"])}</p><p class="chips"><span class="chip st">{STN[s["st"]]}</span><span class="chip">{e(s["city"])}</span><span class="chip">{CONF[s["conf"]]}</span><span class="chip">{DN[s["div"]]}</span></p>{'<p class="stayjump" style="margin:14px 0 0"><a class="btn alt" href="#stay">Staying over: hotels</a></p>' if s["slug"]=="vanguard" else ""}{BASIC if s["basic"] else ""}</header>
 {heads}<h2>Venues and parking</h2>{picker}<div class="venues">{v}</div>
-<div class="two"><section><h2>Staying over</h2><p>Book close to the venue you are actually going to. Some sports play off campus.</p>{f'<p class="stay">{STAY[s["slug"]]}</p>' if s["slug"] in STAY else ""}
+<div class="two"><section{' id="stay"' if s["slug"]=="vanguard" else ""}><h2>Staying over</h2><p>Book close to the venue you are actually going to. Some sports play off campus.</p>{f'<p class="stay">{STAY[s["slug"]]}</p>' if s["slug"] in STAY else ""}
 <p class="btns"><a class="btn hotel" data-city="{e(s["city"])}" href="{e(hotel_href)}" target="_blank" rel="noopener">Hotels in {e(s["city"].split(",")[0])}</a>
 <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query={q("restaurants near "+s["full"]+" "+s["city"])}" target="_blank" rel="noopener">Food near campus</a></p></section>
 <section><h2>Can't make the trip?</h2><p>{STREAM[s["conf"]]}</p><p class="btns">{'<a class="btn alt" href="https://www.flocollege.com" target="_blank" rel="noopener">FloCollege</a> ' if s["conf"] in("NWC","SCIAC") else ''}<a class="btn alt" href="{s["site"]}" target="_blank" rel="noopener">{e(s["nick"])} schedule</a></p></section></div>
